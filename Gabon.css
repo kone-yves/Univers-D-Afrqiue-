@@ -1,0 +1,434 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header img{
+    width: 100%;
+  height: 90vh;
+    object-fit: cover;
+}
+.link a{
+    text-decoration: none;
+    color: red;
+    
+}
+.link li{
+    list-style: none;
+   
+}
+.link{
+    position: absolute;
+    top: 10%;
+    left: 65%;  
+}
+ul{
+    width: max-content;
+    position: relative;
+    cursor: pointer;
+}
+ul:hover{
+    color: orangered;
+    transition: 1s;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: underline;
+    color:white;
+   font-size: 20px;
+   font-family: Kavoon;
+}
+.presentation{
+    position: absolute;
+    top: 40%;
+    left: 5%;
+    color: red;
+    font-size: large;
+    font-family: Kavoon;
+}
+.ivory{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    color: white;
+    font-family:Kavoon;
+    font-size: 30px;
+}
+.ivoire{
+    position: absolute;
+    top: 65%;
+    left: 5%;
+    color: white;
+    font-family:Kavoon;
+    font-size: 30px;
+}
+.welcom{
+    position: absolute;
+    top: 71%;
+    left: 69%;
+    color: white;
+    font-family:Kavoon;
+    font-size: 50px;
+}
+.welcom h1{
+    background: linear-gradient(to right,black,red,#00BFFF,black);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s  infinite alternate;
+}
+@keyframes animate-gradient {
+    to {
+        background-position: 200%;
+    }
+}
+
+.write{
+    text-align: center;
+    font-family: Kavoon;
+}
+.verticale{
+    width: 100px;
+   background-color: #00BFFF;
+    padding: 5px;
+    margin-left: 46%;
+    margin-top: 10px;
+}
+.chiffre{
+    text-align: center;
+    margin-top: 70px;
+    font-family: Kavoon;
+    font-size: large;
+    text-decoration: underline;
+}
+.image2 img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.pib{
+  margin-top: -190px;
+   color: red;
+   font-family: Kavoon;
+   margin-left: 80px;
+   font-size: large;
+   text-decoration: underline #006400;
+   display: flex;
+   justify-content: space-around;
+}
+.ligne1{
+    padding: 1px;
+    width: 10px;
+    height: 25vh;
+   background-color: #006400;
+    margin-left:80vh;
+    margin-top: -20px;
+    position: absolute;
+}
+.ligne2{
+    padding: 1px;
+    width: 10px;
+    height: 25vh;
+   background-color: #006400;
+    margin-left:140vh;
+    margin-top: -20px;
+    position: absolute;
+}
+.autre{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: red;
+    font-family: Kavoon;
+    font-size: 24px;
+}
+.hab{
+    margin-left: -100px;  
+}
+.card img{
+    width: 300px;
+    height: 200px;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+.card1{
+    box-shadow: 0 0 10px rgb(0, 0,0,0.1);
+   
+}
+.abidjan{
+    position: absolute;
+    margin-top: -180px;
+    margin-left: 14%;
+    background-color: #00BFFF;
+    color: white;
+    font-size: 20px;
+}
+.Assinie{
+    position: absolute;
+    margin-top: -180px;
+    margin-left: 14%;
+    background-color: #00BFFF;
+    color: white;
+    font-size: 20px;
+}
+.basilic{
+    position: absolute;
+    margin-top: -180px;
+    margin-left: 14%;
+    background-color: #00BFFF;
+    color: white;
+    font-size: 20px;
+}
+.POLITIQUE{
+    margin-top: 130px;
+    text-align: center;
+    font-family: Kavoon;
+    text-decoration: underline;
+}
+.homme img{
+    width: 300px;
+}
+.homme{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 80px;
+}
+.homme1{
+    box-shadow: 0 0 10px rgb(0, 0,0,0.1);
+
+   font-family: Kavoon;
+   text-align: center;
+   max-width: 300px;
+}
+.minitre img{
+    width: 300px;
+    height: 200px;
+  
+  
+}
+.homme1 h3{
+    background-color: #00BFFF;
+    color: white;
+}
+.minitre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 100px;
+}
+.ministre1{
+    box-shadow: 0 0 10px rgb(0, 0,0,0.1);
+   padding-bottom: 60px;
+   text-align: center;
+   font-family: Kavoon;
+   max-width: 300px;
+}
+.ministre1 h3{
+    background-color: #00BFFF;
+    color: white;
+}
+.culture {
+    margin-top: 50px;
+}
+.culture{
+    margin-left: 100px;
+    font-family: Kavoon;
+    margin-top: 60px;
+}
+.general img{
+    width: 300px;
+    height: 200px;
+
+}
+.general{
+    display: flex;
+    justify-content: flex-end;
+}
+.homme1{
+    transition: 1s;
+}
+.homme1:hover{
+    transform: translateY(-15px);
+}
+.ministre1{
+    transition: 1s;
+}
+.ministre1:hover{
+    transform: translateY(-15px);
+}
+.imgculture {
+    display: grid;
+  grid-template-columns: repeat(2,auto);
+  gap: 10px;
+  margin-top: 50px;
+  margin-right: 50px;
+  background-color: #800000;
+  border-radius: 10px;
+  padding: 20px;
+}
+.ivor{
+    color: white;
+    max-width: 300px;
+    margin-top: 100px;
+    margin-right: 200px
+    
+}
+.general{
+    background-color: black;
+}
+.gastronomie h1{
+    text-align: center;
+    margin-top: 30px;
+    text-decoration: underline;
+    font-family: Kavoon;
+}
+.gastronomie p{
+    text-align: center;
+    font-family: Kavoon;
+}
+.imgA img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.imgA img{
+    transition: 1s;
+}
+.imgA:hover img{
+    scale: 1.1;
+}
+
+.imgA{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.gastronomie1 h2{
+    text-align: center;
+    background: linear-gradient(to right,black,red);
+   background-clip: text;
+    color: transparent;
+    font-size: 3em;
+    font-weight: bold;
+   font-family: Kavoon;
+}
+.descend{
+    margin-top: 30px;
+}
+.ln1{
+    padding: 1px;
+    width: 10px;
+    height: 10vh;
+   background-color: #800000;
+    margin-left:15vh;
+    margin-top: -60px;
+    position: absolute;
+}
+.ln2{
+    padding: 1px;
+    width: 10px;
+    height: 10vh;
+   background-color: #800000;
+    margin-left:156vh;
+    margin-top: -60px;
+    position: absolute;
+}
+.economie img{
+    width: 500px;
+    height: 300px;
+ 
+}
+.ecimg img{
+margin-left: 100px;
+}
+.economie{
+  display: grid;
+  grid-template-columns: repeat(2,auto);
+  gap: 10px;
+  margin-top: 100px;
+  margin-right: 50px;
+  border-radius: 10px;
+  padding: 20px;
+  
+ 
+}
+.economie h1{
+    margin-top: 20px;
+    text-decoration: underline;
+    font-family: Kavoon;
+}
+.ecimg1 img{
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    margin-top: -150px;
+    margin-left: 600px;
+    border-radius: 5px;
+    border: 10px solid  red;
+}
+.ecimg2 img{
+    width: 200px;
+    height: 150px;
+    position: absolute;
+   margin-left: 200px;
+   margin-top: -70px;
+   border-radius: 5px;
+   border: 10px solid  red;
+}
+.footer{
+    display: flex;
+    margin-top: 300px;
+    justify-content: space-around;
+    color:white;
+    background-color: black;
+    font-family: Kavoon;
+    padding: 20px;
+}
+.bientot{
+    position: absolute;
+    margin-top: 230px;
+    margin-left: 900px;
+    font-size: 35px;
+    font-family: Kavoon;
+}
+.bientot h1{
+    background: linear-gradient(to right,#800000,black,white,black);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s  infinite alternate;
+}
+@keyframes animate-gradient {
+    to {
+        background-position: 200%;
+    }
+}
+.ln10{
+    padding: 1px;
+    width: 10px;
+    height: 82vh;
+   background-color: #800000;
+    margin-left:vh;
+    margin-top: -60px;
+    position: absolute;
+}
+.droits{
+    margin-left:30px;
+}
+.icone{
+    color: white;
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 1100px;
+}
