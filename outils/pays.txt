@@ -1,0 +1,298 @@
+# Un bloc par pays, séparés par une ligne vide.
+# 1: fichier ; iso2 ; iso3 ; dossier photos ; nom ; article+nom ; "de"+nom ; adjectif féminin ; capitale ; css
+# 2: lieux (3)  — "*" devant = carte texte (aucune photo fiable du pays)
+# 3: plats (4)  — idem
+# 4: culture    5: agriculture
+AfriqueduSud.html;za;ZAF;afriquedusud;Afrique du Sud;l'Afrique du Sud;de l'Afrique du Sud;sud-africaine;Pretoria (exécutif), Le Cap (parlement), Bloemfontein (justice);AfriqueduSud.css
+Afrique du Sud;Le Cap;Montagne de la Table
+Koeksisters;Braai;Vetkoek;Sosaties
+Surnommée la « nation arc-en-ciel », l'Afrique du Sud reconnaît douze langues officielles, dont le zoulou, le xhosa, l'afrikaans, l'anglais et la langue des signes. Les maisons peintes des Ndebele, les danses zouloues, le jazz des townships et l'amapiano témoignent de cette diversité. L'héritage de Nelson Mandela et de la lutte contre l'apartheid reste au cœur de l'identité nationale.
+L'agriculture sud-africaine est l'une des plus diversifiées du continent. Le maïs, le blé, la canne à sucre et le tournesol y côtoient les agrumes, les pommes et le raisin. Le pays compte parmi les grands exportateurs mondiaux d'agrumes, et les vignobles du Cap sont réputés. L'élevage bovin et ovin occupe la majeure partie des terres agricoles.
+
+Algerie.html;dz;DZA;Algerieimg;Algérie;l'Algérie;de l'Algérie;algérienne;Alger;Algerie.css
+Tipaza;Notre-Dame d'Afrique, Alger;Mémorial du Martyr, Alger
+Tajine;Chakchouka;Couscous;*Chorba
+La culture algérienne mêle héritages amazigh, arabe, ottoman et méditerranéen. L'arabe et le tamazight sont les deux langues officielles. Le raï, né à Oran, le chaâbi d'Alger et la musique andalouse rythment la vie du pays. La Casbah d'Alger, les ruines romaines de Timgad et de Djémila et les gravures du Tassili n'Ajjer sont inscrites au patrimoine mondial de l'UNESCO.
+L'agriculture se concentre au nord, dans les plaines du Tell et sur les hauts plateaux, où l'on cultive surtout le blé et l'orge. L'olivier, les agrumes, la vigne et le maraîchage complètent la production. Au Sahara, les oasis de Biskra et de Tolga donnent la datte Deglet Nour, l'un des produits phares du pays. Le manque d'eau reste le principal défi.
+
+Angola.html;ao;AGO;angola;Angola;l'Angola;de l'Angola;angolaise;Luanda;Angola.css
+Angola;Angola;Angola
+Poulet en sauce;Gâteau à l'ananas;Crevettes au riz;Crevettes à la tomate
+La culture angolaise associe traditions bantoues et influences portugaises. Le portugais est la langue officielle, aux côtés du kimbundu, de l'umbundu et du kikongo. Le semba, ancêtre probable de la samba, et la kizomba font danser bien au-delà des frontières. La statuette du Penseur, issue de l'art tchokwé, est devenue un symbole national.
+L'agriculture fait vivre une grande partie de la population, surtout sur les hauts plateaux du centre. Le manioc, le maïs, la patate douce, le haricot et la banane sont les principales cultures. L'Angola fut un grand producteur mondial de café avant la guerre civile et cherche aujourd'hui à relancer cette filière pour dépendre moins du pétrole.
+
+Benin.html;bj;BEN;Benin;Bénin;le Bénin;du Bénin;béninoise;Porto-Novo (siège du gouvernement : Cotonou);Benin.css
+Place de l'Étoile rouge, Cotonou;Statue de l'Amazone, Cotonou;Porte du Non-Retour, Ouidah
+Adjagbé;Attassi;Bokoun;Akpan
+Berceau du vodoun, le Bénin célèbre chaque mois de janvier cette religion traditionnelle, notamment à Ouidah. Les Fon, les Adja, les Yoruba et les Bariba composent une grande mosaïque de peuples et de langues. Les palais royaux d'Abomey rappellent la puissance du royaume du Dahomey et de ses guerrières, les Agodjié. Les masques Guèlèdè sont inscrits au patrimoine immatériel de l'UNESCO.
+Le coton est le premier produit d'exportation du Bénin, qui figure parmi les plus grands producteurs africains. L'anacarde, l'ananas pain de sucre et le karité sont aussi exportés. Pour l'alimentation, les familles cultivent le maïs, le manioc, l'igname et le niébé. L'agriculture reste l'un des principaux employeurs du pays.
+
+Botwana.html;bw;BWA;Botwana;Botswana;le Botswana;du Botswana;botswanaise;Gaborone;Botwana.css
+*Delta de l'Okavango;Gaborone;Gaborone
+Seswaa;*Bogobe;*Morogo;*Diphaphatha
+La culture du Botswana repose sur les traditions tswana et sur la kgotla, l'assemblée du village où chacun peut prendre la parole. Le setswana est la langue nationale et l'anglais la langue officielle. Le peuple San, l'un des plus anciens du monde, a laissé des milliers de peintures rupestres à Tsodilo. La vannerie du delta de l'Okavango est réputée pour ses motifs.
+L'élevage bovin domine l'agriculture du Botswana et la viande de bœuf est exportée, notamment vers l'Europe. Le climat semi-aride et les sols du Kalahari limitent les cultures : on y sème surtout du sorgho, du maïs, du mil et des haricots. Une grande partie des céréales doit être importée.
+
+Burkina.html;bf;BFA;burkina;Burkina Faso;le Burkina Faso;du Burkina Faso;burkinabè;Ouagadougou;Burkina.css
+Burkina Faso;Village traditionnel;Cascades
+Riz gras au poisson;Gonré;Tô sauce gombo;Poulet au couscous
+Le nom Burkina Faso signifie « la patrie des hommes intègres ». Une soixantaine d'ethnies y vivent, dont les Mossi, les plus nombreux. Le pays est une capitale du cinéma africain grâce au FESPACO, organisé à Ouagadougou depuis 1969. Le Salon international de l'artisanat, les masques, le bronze et le Faso Dan Fani, pagne tissé en coton, font sa renommée.
+L'agriculture occupe la majorité de la population active. Le sorgho, le mil, le maïs et le niébé nourrissent les familles, tandis que le coton, le sésame, l'anacarde et le karité sont exportés. L'élevage est également essentiel. Face à la sécheresse, les paysans ont développé des techniques reconnues, comme le zaï et les cordons pierreux.
+
+burundi.html;bi;BDI;burundi;Burundi;le Burundi;du Burundi;burundaise;Gitega (capitale économique : Bujumbura);burundi.css
+Burundi;Collines du Burundi;Burundi
+*Mukeke;Ibiharage;Ubugari en sauce;Ibitoke
+Le Burundi est célèbre pour ses tambours sacrés, dont la danse rituelle est inscrite au patrimoine immatériel de l'UNESCO. Le kirundi est parlé dans tout le pays, une unité linguistique rare en Afrique ; le français et l'anglais sont aussi langues officielles. La vannerie, la danse et la poésie orale accompagnent les grandes fêtes et les mariages.
+L'agriculture fait vivre la très grande majorité des Burundais, sur de petites parcelles familiales en collines. Le café et le thé sont les principales cultures d'exportation. La banane, le haricot, le manioc, la patate douce et le maïs forment la base de l'alimentation. La pression sur les terres et l'érosion sont les grands défis du secteur.
+
+Cameroon.html;cm;CMR;cameroon img;Cameroun;le Cameroun;du Cameroun;camerounaise;Yaoundé;Cameroon.css
+Cameroun;Monument de la Réunification, Yaoundé;Cameroun
+Ndolé;Poisson braisé;Eru;Ndolé aux crevettes
+Surnommé « l'Afrique en miniature », le Cameroun rassemble plus de 250 langues et groupes ethniques. Le français et l'anglais sont les deux langues officielles. Le makossa et le bikutsi ont fait le tour du monde avec des artistes comme Manu Dibango. Les chefferies bamiléké, le palais des rois Bamoun à Foumban et le Ngondo du peuple Sawa entretiennent des traditions vivantes.
+Pilier de l'économie, l'agriculture emploie une grande partie de la population. Le cacao, le café, le coton, la banane, l'hévéa et l'huile de palme alimentent les exportations. Le manioc, le plantain, le macabo, le maïs et l'igname nourrissent le pays et ses voisins. La variété des climats permet de cultiver presque toutes les plantes tropicales.
+
+Centr.html;cf;CAF;Centrafrique;République centrafricaine;la République centrafricaine;de la République centrafricaine;centrafricaine;Bangui;Centr.css
+*Chutes de Boali;*Dzanga-Sangha;*Bangui
+Feuilles de manioc;Chenilles sautées;Légumes-feuilles au poulet;Plantain frit
+La Centrafrique est unie par le sango, langue nationale et officielle avec le français. Les Gbaya, les Banda, les Mandja et les Sara comptent parmi ses principaux peuples. Les chants polyphoniques des Pygmées Aka, d'une grande complexité, sont inscrits au patrimoine immatériel de l'UNESCO. La sculpture sur bois et les tableaux en ailes de papillon sont des arts réputés.
+L'agriculture occupe la majorité de la population et reste surtout vivrière. Le manioc est l'aliment de base, avec l'arachide, le maïs, le sorgho et l'igname. Le coton et le café sont cultivés pour l'exportation. L'élevage et les produits de la forêt, comme le miel et les chenilles, complètent les revenus des familles.
+
+Chad.html;td;TCD;Chad;Tchad;le Tchad;du Tchad;tchadienne;N'Djaména;Chad.css
+N'Djaména;Désert tchadien;N'Djaména
+*Boule de mil;*Daraba;*Jarret de bœuf;*Kissar
+Avec plus de 120 langues, le Tchad est un carrefour entre le Sahara, le Sahel et l'Afrique centrale. Le français et l'arabe sont les langues officielles. Les Sara, les Arabes, les Kanembou et les Toubou y ont chacun leurs traditions. Les lacs d'Ounianga et le massif de l'Ennedi, couvert d'art rupestre, sont classés au patrimoine mondial de l'UNESCO.
+L'agriculture et l'élevage occupent la majeure partie de la population active. Le mil, le sorgho, l'arachide et le sésame sont cultivés dans le Sahel et au sud, où l'on produit aussi le coton. Le cheptel tchadien est l'un des plus importants d'Afrique. Le pays est également un grand fournisseur de gomme arabique.
+
+Congo.html;cd;COD;congo;République démocratique du Congo;la République démocratique du Congo;de la République démocratique du Congo;congolaise (RDC);Kinshasa;Congo.css
+*Parc national des Virunga;*Fleuve Congo;*Kinshasa
+*Pondu;*Poulet à la moambe;*Liboke;*Fufu
+Plus de 200 langues sont parlées en RDC. Le français est la langue officielle ; le lingala, le swahili, le kikongo et le tshiluba sont les langues nationales. La rumba congolaise, partagée avec le Congo voisin, est inscrite au patrimoine immatériel de l'UNESCO. Kinshasa vibre aussi au rythme du ndombolo et de l'élégance des sapeurs. Les masques et sculptures Kuba, Luba et Songye sont mondialement connus.
+La RDC possède d'immenses terres arables, dont une petite partie seulement est exploitée. L'agriculture, surtout familiale, occupe la majorité des actifs. Le manioc, le maïs, le plantain, le riz et l'arachide sont les cultures de base. Le café, le cacao et l'huile de palme sont produits pour la vente et l'exportation.
+
+CongoBrazzaville.html;cg;COG;-;République du Congo;la République du Congo;de la République du Congo;congolaise (Brazzaville);Brazzaville;Congo.css
+*Parc d'Odzala-Kokoua;*Gorges de Diosso;*Basilique Sainte-Anne, Brazzaville
+*Saka-saka;*Poulet à la moambe;*Maboké;*Poisson salé
+Le Congo, dont la capitale Brazzaville fait face à Kinshasa de l'autre côté du fleuve, a le français pour langue officielle, le lingala et le kituba pour langues nationales. Les Kongo, les Téké et les Mbochi sont ses principaux peuples. La rumba congolaise, la Sape et l'École de peinture de Poto-Poto, fondée en 1951, font rayonner sa culture.
+L'agriculture reste modeste face au pétrole et une bonne part des aliments est importée. Le manioc est la culture principale, avec la banane plantain, l'arachide et le maïs. Le sucre, le cacao, le café et l'huile de palme sont produits en plus petite quantité. La forêt, qui couvre plus de la moitié du territoire, fournit le bois exporté.
+
+côte d'ivoire.html;ci;CIV;imageci;Côte d'Ivoire;la Côte d'Ivoire;de la Côte d'Ivoire;ivoirienne;Yamoussoukro (capitale économique : Abidjan);côte d'ivoire.css
+Abidjan;Assinie;Basilique;Boulay;Cascade;San-Pédro
+Sauce arachide;Alloco;Garba;Sauce graine
+La Côte d'Ivoire réunit plus de soixante ethnies : Baoulé, Bété, Dan, Sénoufo, Malinké, Agni… Les masques Dan, Baoulé et Gouro sont célèbres dans le monde entier, tout comme les toiles de Korhogo. Le zouglou et le coupé-décalé, nés à Abidjan, font danser toute l'Afrique. Le zaouli, danse des Gouro, est inscrit au patrimoine immatériel de l'UNESCO, comme le savoir-faire de l'attiéké.
+La Côte d'Ivoire est le premier producteur mondial de cacao et l'un des tout premiers de noix de cajou. Le café, l'hévéa, l'huile de palme, le coton, la banane et l'ananas complètent les exportations. L'igname, le manioc, le plantain et le riz nourrissent la population. L'agriculture est l'un des moteurs de l'économie et de l'emploi.
+
+Djibou.html;dj;DJI;djibouti;Djibouti;Djibouti;de Djibouti;djiboutienne;Djibouti;Djibouti.css
+Caravane de sel, lac Assal;Djibouti;*Lac Abbé
+Injera garnie;Lahoh;Spaghettis à la viande;Skoudehkaris
+Au carrefour de l'Afrique et de la péninsule Arabique, Djibouti réunit surtout les peuples Issa-Somali et Afar. Le français et l'arabe sont langues officielles, le somali et l'afar langues nationales. La poésie orale tient une grande place dans la vie sociale. Le xeer ciise, droit coutumier oral des Issa, est inscrit au patrimoine immatériel de l'UNESCO.
+Le climat très aride laisse peu de place aux cultures : les terres arables sont rares et la plupart des aliments sont importés. L'élevage nomade de chèvres, de moutons et de dromadaires domine. De petits jardins irrigués produisent tomates, dattes et autres fruits et légumes, tandis que la pêche complète les ressources.
+
+Egypt.html;eg;EGY;egypt;Égypte;l'Égypte;de l'Égypte;égyptienne;Le Caire;Egypt.css
+Temple de Louxor;Pyramides de Gizeh;Sphinx de Gizeh
+Riz aux oignons frits;Koshari;Feuilles de vigne farcies;Légumes grillés
+Héritière d'une civilisation de plus de 5 000 ans, l'Égypte conserve les pyramides de Gizeh, les temples de Louxor et la vallée des Rois. L'arabe est la langue officielle. Le Caire est une capitale du cinéma et de la chanson arabes, portée par la voix d'Oum Kalthoum. L'écrivain Naguib Mahfouz a reçu le prix Nobel de littérature en 1988.
+Presque toute l'agriculture égyptienne dépend du Nil et se concentre dans sa vallée et son delta. Le blé, le maïs, le riz, la canne à sucre et la betterave sont les grandes cultures. Le coton à longues fibres est réputé, et le pays est le premier producteur mondial de dattes. Le blé doit malgré tout être importé en grande quantité.
+
+Eritrea.html;er;ERI;eritrea;Érythrée;l'Érythrée;de l'Érythrée;érythréenne;Asmara;Eritrea.css
+Érythrée;Hauts plateaux;Fiat Tagliero, Asmara
+Zigni;Ga'at;Injera garnie;Tsebhi
+L'Érythrée compte neuf groupes ethniques officiellement reconnus, dont les Tigrinya et les Tigré. Le tigrinya, l'arabe et l'anglais sont les principales langues de travail. Asmara, ville au style Art déco et moderniste unique, est inscrite au patrimoine mondial de l'UNESCO. La cérémonie du café et la passion du cyclisme rythment la vie quotidienne.
+L'agriculture et l'élevage font vivre la majorité de la population, malgré des pluies irrégulières. Le sorgho, le mil, l'orge, le blé et le teff sont cultivés, surtout sur les hauts plateaux. Le pays construit des barrages et des retenues pour développer l'irrigation. La mer Rouge offre aussi un important potentiel de pêche.
+
+Ethiopie.html;et;ETH;Ethiopie;Éthiopie;l'Éthiopie;de l'Éthiopie;éthiopienne;Addis-Abeba;Ethiopie.css
+Addis-Abeba;*Monts Simien;Église Saint-Georges, Lalibela
+Beyaynetu;Injera et shiro;*Doro wat;*Kitfo
+Jamais colonisée durablement, l'Éthiopie possède son propre alphabet, le guèze, et son propre calendrier de treize mois. Plus de 80 langues y sont parlées, dont l'amharique et l'oromo. Les églises taillées dans la roche de Lalibela, les stèles d'Axoum et la fête de Timkat font partie de ses trésors. Addis-Abeba accueille le siège de l'Union africaine.
+Berceau du café arabica, l'Éthiopie en est le premier producteur africain. L'agriculture emploie la majorité de la population. Le teff, céréale de l'injera, le maïs, le blé, l'orge et le sorgho sont les cultures principales. Le pays possède aussi l'un des plus grands cheptels d'Afrique et exporte des fleurs coupées et du sésame.
+
+gabon.html;ga;GAB;GABON;Gabon;le Gabon;du Gabon;gabonaise;Libreville;Gabon.css
+Libreville;Stade du Gabon;*Parc national de la Lopé
+*Poulet nyembwe;*Feuilles de manioc;*Odika;*Poisson à l'étouffée
+Le Gabon rassemble une quarantaine de peuples, dont les Fang, les Punu, les Myènè et les Nzebi. Le français est la langue officielle. Le bwiti, rite spirituel lié à l'iboga, et les masques blancs punu sont connus dans le monde entier. Les épopées du Mvet, chantées avec la harpe-cithare du même nom, transmettent la mémoire des Fang.
+La forêt couvre près de 90 % du territoire et l'agriculture occupe une place limitée ; une grande partie des aliments est importée. Le manioc, la banane plantain, le taro et l'igname sont les principales cultures vivrières. L'huile de palme et l'hévéa se développent, ainsi que le cacao et le café, pour diversifier une économie tournée vers le pétrole.
+
+Gambie.html;gm;GMB;-;Gambie;la Gambie;de la Gambie;gambienne;Banjul;Gambie.css
+*Île Kunta Kinteh;*Cercles de pierres de Wassu;*Fleuve Gambie
+*Domoda;*Benachin;*Supakanja;*Yassa
+La Gambie, plus petit pays d'Afrique continentale, s'étire le long du fleuve qui lui donne son nom. Les Mandingues, les Peuls, les Wolofs et les Diolas y vivent en bonne entente, et l'anglais est la langue officielle. Les griots et la kora y transmettent l'histoire des familles. Le Kankurang, rite d'initiation mandingue, est inscrit au patrimoine immatériel de l'UNESCO.
+L'arachide est la culture commerciale historique de la Gambie. Le mil, le maïs, le sorgho et le riz, souvent cultivé par les femmes près du fleuve, servent à l'alimentation. L'agriculture dépend presque entièrement de la saison des pluies. La pêche, le maraîchage et l'anacarde offrent des revenus complémentaires.
+
+Ghana.html;gh;GHA;Ghanaimg;Ghana;le Ghana;du Ghana;ghanéenne;Accra;Ghana.css
+Mausolée de Kwame Nkrumah, Accra;Mausolée de Kwame Nkrumah, Accra;*Château de Cape Coast;*Lac Volta;*Parc national de Mole;*Kumasi
+Banku au tilapia;Riz sauté;Ampesi;Poulet aux poivrons
+Premier pays d'Afrique subsaharienne à obtenir son indépendance de la Grande-Bretagne, en 1957, le Ghana est la patrie du panafricaniste Kwame Nkrumah. Les Akan, les Ewe, les Ga et les Dagomba y vivent, et l'anglais est la langue officielle. Le tissu kente, les symboles adinkra, le highlife et l'afrobeats font la fierté du pays. Le tissage du kente est inscrit au patrimoine immatériel de l'UNESCO.
+Le Ghana est l'un des deux plus grands producteurs mondiaux de cacao avec la Côte d'Ivoire. Il produit aussi de l'igname, dont il est un exportateur important, du manioc, du maïs, du plantain et du riz. L'anacarde, le karité et l'huile de palme se développent. La pêche joue un grand rôle dans l'alimentation du littoral.
+
+Guinea.html;gn;GIN;Guinea;Guinée;la Guinée;de la Guinée;guinéenne;Conakry;Guinea.css
+Conakry;Conakry;Chutes de Guinée
+Riz sauce;Sauce feuilles;Riz gras;Poulet aux oignons
+La Guinée est une terre de griots et de percussions : le djembé et le balafon y sont rois. Les Peuls, les Malinkés et les Soussous forment ses plus grands groupes, et le français est la langue officielle. Les Ballets africains, fondés par Keïta Fodéba, ont porté la danse guinéenne dans le monde entier. Le Sosso-Bala, balafon sacré gardé à Niagassola, est reconnu par l'UNESCO.
+L'agriculture emploie la majorité des Guinéens et le riz est l'aliment de base. Le fonio, le manioc, le maïs et l'arachide sont aussi très répandus. Le café, la banane, l'ananas, la mangue et l'anacarde sont vendus ou exportés. Le Fouta-Djalon, surnommé le « château d'eau de l'Afrique de l'Ouest », offre de grandes possibilités d'irrigation.
+
+Guineeq.html;gq;GNQ;Guine equatoriale;Guinée équatoriale;la Guinée équatoriale;de la Guinée équatoriale;équato-guinéenne;Malabo (transfert vers Ciudad de la Paz);Guineeq.css
+Guinée équatoriale;Cathédrale de Malabo;Lac de cratère
+Poulet au riz;Poulet aux légumes;Nougat d'arachide;Plantain en sauce
+La Guinée équatoriale est le seul pays d'Afrique subsaharienne où l'espagnol est langue officielle, avec le français et le portugais. Les Fang vivent surtout sur le continent, les Bubi sur l'île de Bioko. Le balélé, danse accompagnée de chants et de percussions, anime les fêtes. L'architecture coloniale espagnole marque encore Malabo.
+Avant la découverte du pétrole, l'économie reposait sur le cacao, notamment celui de Bioko, et sur le café. Aujourd'hui l'agriculture est surtout vivrière : manioc, taro, patate douce, banane plantain. L'exploitation du bois et la pêche complètent le secteur. Une grande partie de la nourriture consommée est importée.
+
+Guinneb.html;gw;GNB;Guinne bissau;Guinée-Bissau;la Guinée-Bissau;de la Guinée-Bissau;bissau-guinéenne;Bissau;Guineeb.css
+Guinée-Bissau;Bissau;Guinée-Bissau
+Ragoût aux légumes;Avocat farci au thon;Riz à la tomate;Poulet sauce arachide
+Le portugais est la langue officielle de la Guinée-Bissau, mais c'est le créole, le kriol, qui unit les Balantes, les Peuls, les Mandingues et les Bijagos. Le gumbe est la musique nationale. L'archipel des Bijagos, inscrit au patrimoine mondial de l'UNESCO en 2025, a gardé une organisation où les femmes tiennent une place centrale. Le carnaval de Bissau est la grande fête du pays.
+La noix de cajou est la principale culture commerciale et représente la très grande majorité des exportations. Le riz, souvent cultivé dans des rizières gagnées sur la mangrove, est l'aliment de base. Le mil, le manioc, l'arachide et la patate douce complètent les récoltes. La pêche offre également de grandes ressources.
+
+Keneya.html;ke;KEN;keneya;Kenya;le Kenya;du Kenya;kényane;Nairobi;Keneya.css
+Côte kényane;Savane;Nairobi
+Nyama, ugali et sukuma wiki;Ugali et ragoûts;Nyama choma et kachumbari;*Githeri
+Plus de quarante peuples composent le Kenya, dont les Kikuyu, les Luhya, les Luo, les Kalenjin et les Maasaï. Le swahili et l'anglais sont les langues officielles. La vieille ville de Lamu témoigne de la culture swahilie de la côte. Wangari Maathai, prix Nobel de la paix 2004, et les champions de course de fond font la fierté du pays.
+Le Kenya est l'un des premiers exportateurs mondiaux de thé et un grand fournisseur de fleurs coupées. Le café, l'avocat et les légumes verts sont aussi exportés. Le maïs, base de l'ugali, le haricot et la pomme de terre nourrissent la population. L'élevage est vital pour les communautés pastorales des zones arides.
+
+Lesotho.html;ls;LSO;Lesotho;Lesotho;le Lesotho;du Lesotho;du Lesotho;Maseru;Lesotho.css
+*Chutes de Maletsunyane;*Thaba Bosiu;*Col de Sani
+*Papa;*Moroho;*Likhobe;*Motoho
+Entièrement entouré par l'Afrique du Sud, le « royaume dans le ciel » est une monarchie dont tout le territoire se trouve à plus de 1 000 mètres d'altitude. Le sesotho et l'anglais sont les langues officielles historiques. Les Basotho portent une couverture de laine traditionnelle et le chapeau conique mokorotlo, qui figure sur le drapeau. Le poney basotho reste un moyen de transport en montagne.
+Les terres cultivables sont rares et l'érosion est forte. Le maïs, le sorgho, le blé et le haricot sont les principales cultures, surtout familiales. L'élevage de moutons et de chèvres fournit la laine et le mohair, des exportations réputées. L'eau des montagnes, vendue à l'Afrique du Sud, est une ressource majeure.
+
+Liberia.html;lr;LBR;Liberia;Liberia;le Liberia;du Liberia;libérienne;Monrovia;Liberia.css
+Cascade;Monrovia;Église
+Bœuf en sauce et riz;Riz jollof;Poulet aux légumes;Poulet au plantain
+Plus ancienne république d'Afrique, le Liberia est indépendant depuis 1847. Il fut fondé par des Afro-Américains libres venus rejoindre les peuples déjà présents. Seize groupes ethniques, dont les Kpelle et les Bassa, y vivent ; l'anglais est la langue officielle. Les Vaï ont inventé leur propre écriture au XIXe siècle. Ellen Johnson Sirleaf y est devenue la première femme élue présidente en Afrique.
+Le caoutchouc est la principale culture d'exportation du Liberia, qui abrite l'une des plus grandes plantations d'hévéas au monde, à Harbel. L'huile de palme, le cacao et le café complètent les ventes. Le riz et le manioc sont les aliments de base, mais une bonne partie du riz est importée.
+
+Libye.html;ly;LBY;libye;Libye;la Libye;de la Libye;libyenne;Tripoli;Libye.css
+Théâtre de Sabratha;Château rouge, Tripoli;Libye
+*Bazin;*Couscous bil-bosla;*Shorba libyenne;*Usban
+La Libye mêle héritages amazigh, arabe, phénicien, grec et romain. L'arabe est la langue officielle. Les cités antiques de Leptis Magna, Sabratha et Cyrène, la vieille ville de Ghadamès et les peintures rupestres de l'Acacus sont classées au patrimoine mondial de l'UNESCO. Le thé vert, la poésie populaire et les fêtes touarègues de Ghat rythment la vie sociale.
+Le désert couvre plus de 90 % du territoire et l'agriculture se limite à la côte, aux montagnes et aux oasis. L'orge, le blé, l'olive, la datte, la tomate et les agrumes sont les principales productions. La Grande Rivière artificielle amène l'eau fossile du Sahara vers le nord. La plupart des aliments sont toutefois importés.
+
+Madagascar.html;mg;MDG;Madagascar;Madagascar;Madagascar;de Madagascar;malgache;Antananarivo;Madagascar.css
+Tsingy de Bemaraha;Côte malgache;Allée des Baobabs
+Sambos;Fruits de mer;Langouste grillée;Romazava
+Peuplée par des ancêtres venus d'Asie du Sud-Est et d'Afrique, l'île de Madagascar possède une culture unique. Le malgache et le français sont les langues officielles. Le famadihana, ou retournement des morts, illustre le lien profond avec les ancêtres. Le hira gasy, la valiha et le kabary, art du discours, sont au cœur des fêtes. L'essentiel des plantes et animaux de l'île n'existe nulle part ailleurs.
+Madagascar est le premier producteur mondial de vanille et un important fournisseur de clou de girofle. Le riz, cultivé partout et souvent en terrasses, est la base de tous les repas. Le manioc, le maïs, la patate douce, le litchi et le café complètent les récoltes. Le zébu tient une grande place économique et symbolique.
+
+Malawi.html;mw;MWI;Malawi;Malawi;le Malawi;du Malawi;malawite;Lilongwe;Malawi.css
+*Lac Malawi;*Mont Mulanje;*Parc national de Liwonde
+*Nsima;*Chambo grillé;*Ndiwo;*Kondowole
+Surnommé « le cœur chaud de l'Afrique » pour l'accueil de ses habitants, le Malawi réunit les Chewa, les Yao, les Tumbuka et les Ngoni. L'anglais est la langue officielle et le chichewa la plus parlée. Le Gule Wamkulu, danse masquée des Chewa, et le nsima, plat national, sont inscrits au patrimoine immatériel de l'UNESCO.
+L'agriculture emploie la grande majorité de la population. Le tabac est la première source d'exportation, suivi notamment du thé, du sucre et des légumineuses. Le maïs, base du nsima, domine les cultures vivrières, avec le manioc et la patate douce. La pêche dans le lac Malawi apporte une part importante des protéines.
+
+Mali.html;ml;MLI;mali;Mali;le Mali;du Mali;malienne;Bamako;Mali.css
+Grande mosquée de Djenné;Bamako;Bamako
+*Tô;*Tiguadèguèna;*Fakoye;*Capitaine grillé
+Héritier des grands empires du Ghana, du Mali et du Songhaï, le Mali est la terre de Soundiata Keïta et de Mansa Moussa. Les Bambara, les Peuls, les Dogon, les Songhaï et les Touareg y vivent. Tombouctou, la grande mosquée de Djenné et les falaises de Bandiagara sont classées par l'UNESCO. La kora, les griots et des voix comme Salif Keïta portent sa musique dans le monde.
+Le Mali est l'un des plus grands producteurs de coton d'Afrique. Le mil, le sorgho, le maïs et le riz, irrigué par le fleuve Niger dans la zone de l'Office du Niger, nourrissent la population. L'élevage est un pilier de l'économie et le bétail est vendu dans toute la région. La mangue et la gomme arabique sont aussi exportées.
+
+Maroc.html;ma;MAR;maroc;Maroc;le Maroc;du Maroc;marocaine;Rabat;Maroc.css
+Maroc;Désert du Sahara;Maroc
+Tajine de fête;Tajine aux légumes;Couscous;Kefta à la tomate
+Le Maroc est un royaume au carrefour des cultures amazighe, arabe, andalouse, africaine et européenne. L'arabe et l'amazighe sont les langues officielles. Les médinas de Fès et de Marrakech, la place Jemaa el-Fna, la musique gnaoua et l'art du zellige attirent des visiteurs du monde entier. Le caftan, le thé à la menthe et l'hospitalité font partie du quotidien.
+L'agriculture représente plus d'un dixième du PIB et emploie une part importante des actifs, surtout en zone rurale. Le blé et l'orge dépendent beaucoup des pluies. Le Maroc exporte tomates, agrumes, fruits rouges et olives, et il est le premier exportateur de sardines en conserve. L'huile d'argan, produite dans le sud-ouest, est unique au monde.
+
+Mauritanie.html;mr;MRT;Mauritanie;Mauritanie;la Mauritanie;de la Mauritanie;mauritanienne;Nouakchott;Mauritanie.css
+Mosquée de Nouakchott;Désert mauritanien;Cité ancienne
+*Thiéboudiène;Calamars grillés;Couscous aux légumes;*Méchoui
+Trait d'union entre le Maghreb et l'Afrique subsaharienne, la Mauritanie réunit Maures, Peuls, Soninkés et Wolofs. L'arabe est la langue officielle. Les villes anciennes de Chinguetti, Ouadane, Tichitt et Oualata conservent de précieux manuscrits et sont classées par l'UNESCO. La poésie, la musique des griots et la cérémonie des trois thés sont au cœur de la vie sociale.
+Le désert occupe la plus grande partie du pays, et l'élevage de dromadaires, de bovins, de moutons et de chèvres domine. Les cultures se concentrent dans la vallée du fleuve Sénégal : riz, mil, sorgho et maïs. Les oasis produisent des dattes. La pêche, dans des eaux parmi les plus poissonneuses du monde, est une source majeure d'exportations.
+
+Mozambique.html;mz;MOZ;Mozambique;Mozambique;le Mozambique;du Mozambique;mozambicaine;Maputo;Mozambique.css
+Archipel du Mozambique;Île de Mozambique;Mozambique
+*Matapa;*Crevettes piri-piri;*Xima;*Poulet à la zambézienne
+Le portugais est la langue officielle du Mozambique, où l'on parle aussi le makua, le tsonga et le sena. Les influences bantoues, swahilies, arabes, indiennes et portugaises s'y mélangent. L'île de Mozambique, ancienne capitale, est classée au patrimoine mondial. La timbila, xylophone du peuple chopi, est reconnue par l'UNESCO, et la marrabenta fait danser Maputo.
+L'agriculture fait vivre la majorité de la population, sur de petites exploitations familiales. Le maïs, le manioc, le riz et le haricot sont les cultures vivrières. Le tabac, le sucre, le coton, la noix de cajou et le sésame sont exportés. Les cyclones et les inondations fragilisent régulièrement les récoltes. La crevette est un produit de la mer renommé.
+
+Namibie.html;na;NAM;Namibie;Namibie;la Namibie;de la Namibie;namibienne;Windhoek;Namibie.css
+Désert du Namib;Windhoek;Lüderitz
+*Kapana;*Oshifima;*Potjiekos;*Mopane séché
+La Namibie est l'un des pays les moins densément peuplés du monde. Les Ovambo, les Herero, les Himba, les Nama et les San y perpétuent leurs traditions. L'anglais est la langue officielle ; l'afrikaans et l'allemand restent très présents. Les gravures de Twyfelfontein et les dunes du Namib sont classées par l'UNESCO. Les robes et coiffes des femmes herero sont célèbres.
+L'élevage de bovins, de moutons et de chèvres domine l'agriculture, et la viande est exportée. Le climat aride limite les cultures au mil, appelé mahangu, au maïs et au blé, surtout au nord. Le raisin de table des bords du fleuve Orange est vendu en Europe. La pêche en Atlantique est également un secteur important.
+
+Niger.html;ne;NER;niger;Niger;le Niger;du Niger;nigérienne;Niamey;Niger.css
+Niamey;Mosquée d'Agadez;*Parc national du W
+*Dambou;*Kilichi;*Tuwo;*Foura
+Les Haoussas, les Zarmas-Songhaïs, les Touaregs, les Peuls et les Kanouris composent la population du Niger. La Cure salée, à In-Gall, rassemble chaque année les éleveurs nomades, et le Guérewol des Peuls Wodaabe est célèbre pour ses concours de beauté masculine. Le centre historique d'Agadez et sa mosquée en terre sont inscrits au patrimoine mondial de l'UNESCO.
+L'agriculture et l'élevage emploient la grande majorité des Nigériens. Le mil et le sorgho sont les cultures de base, et le Niger est l'un des premiers producteurs mondiaux de niébé. L'oignon de Galmi est exporté dans toute la région. Le manque d'eau et l'avancée du désert sont combattus par la régénération naturelle des arbres.
+
+nigeria.html;ng;NGA;nigeria;Nigeria;le Nigeria;du Nigeria;nigériane;Abuja;Nigeria.css
+*Zuma Rock;Nigeria;Lagos
+*Moin moin;Fufu et soupe;Riz jollof;Ragoût de haricots
+Pays le plus peuplé d'Afrique, le Nigeria compte plus de 250 groupes ethniques, dont les Haoussas, les Yorubas et les Igbos. L'anglais est la langue officielle. Nollywood est l'une des plus grandes industries du cinéma au monde. De Fela Kuti à Burna Boy, sa musique rayonne partout. L'écrivain Wole Soyinka a reçu le prix Nobel de littérature en 1986. Les bronzes du Bénin sont des chefs-d'œuvre universels.
+Le Nigeria est le premier producteur mondial de manioc et d'igname. Le maïs, le sorgho, le mil et le riz occupent aussi de vastes surfaces. Le cacao, le sésame, le caoutchouc et la noix de cajou sont exportés. L'agriculture pèse environ un quart de l'économie et emploie une grande partie de la population, mais le pays importe encore des aliments.
+
+Rwanda.html;rw;RWA;Rwanda;Rwanda;le Rwanda;du Rwanda;rwandaise;Kigali;Rwanda.css
+*Parc national des Volcans;Plantations de thé;Rwanda
+Poulet aux légumes verts;Agatogo;Agatogo;Beignets
+Le « pays des mille collines » partage une même langue, le kinyarwanda, aux côtés de l'anglais, du français et du swahili. L'intore, danse des guerriers, est inscrite au patrimoine immatériel de l'UNESCO. L'umuganda réunit chaque mois les habitants pour des travaux d'intérêt commun. La vannerie agaseke, symbole de paix, et la peinture imigongo sont des savoir-faire réputés.
+L'agriculture occupe une grande partie des actifs, sur de petites parcelles en terrasses. Le café et le thé, cultivés en altitude, sont les principales exportations agricoles. La banane, le haricot, la pomme de terre, le manioc et le maïs nourrissent la population. Le programme « une vache par famille pauvre » a aidé de nombreux foyers.
+
+Senegal.html;sn;SEN;Senegal;Sénégal;le Sénégal;du Sénégal;sénégalaise;Dakar;Senegal.css
+Sénégal;Petite Côte;Monument de la Renaissance africaine, Dakar
+Thiéboudiène;Thiéboudiène à partager;Thiébou yapp;Poisson farci
+Pays de la « teranga », l'hospitalité, le Sénégal réunit les Wolofs, les Peuls, les Sérères, les Diolas et les Mandingues. Le français est la langue officielle et le wolof la plus parlée. Le mbalax de Youssou N'Dour, le sabar et la lutte passionnent le pays. L'île de Gorée est un haut lieu de mémoire. Le ceebu jën, ou thiéboudiène, est inscrit au patrimoine immatériel de l'UNESCO.
+L'arachide est la culture commerciale historique du bassin arachidier. Le mil, le riz de la vallée du fleuve Sénégal, le maïs et le niébé nourrissent la population. Dans les Niayes, on cultive des légumes vendus à Dakar et à l'étranger. La mangue de Casamance et surtout la pêche comptent parmi les grandes exportations.
+
+Sierra Leone.html;sl;SLE;Sierra Leone;Sierra Leone;la Sierra Leone;de la Sierra Leone;sierra-léonaise;Freetown;Sierra Leone.css
+Plage de Sierra Leone;Freetown;Freetown
+*Feuilles de manioc;*Groundnut stew;*Riz jollof;*Fufu
+Freetown fut fondée à la fin du XVIIIe siècle pour accueillir d'anciens esclaves affranchis. Leurs descendants, les Krios, ont donné au pays le krio, langue parlée par presque tous, à côté de l'anglais officiel. Les Temne et les Mendé sont les deux plus grands peuples. Les masques sowei des sociétés de femmes Sande sont parmi les plus connus d'Afrique.
+L'agriculture emploie plus de la moitié de la population. Le riz est l'aliment de base, suivi du manioc et de la patate douce. Le cacao, le café et l'huile de palme sont les principales cultures commerciales. La pêche fournit la plus grande part des protéines consommées. Le pays cherche à produire assez de riz pour réduire ses importations.
+
+Somalie.html;so;SOM;Somalie;Somalie;la Somalie;de la Somalie;somalienne;Mogadiscio;Somalie.css
+*Laas Geel;*Plage du Lido, Mogadiscio;*Mosquée Fakr ad-Din
+*Canjeero;*Bariis iskukaris;*Hilib ari;*Suqaar
+La Somalie est surnommée « la nation des poètes » tant la poésie orale y est importante. Le somali et l'arabe sont les langues officielles. Les clans structurent la vie sociale et l'islam est au centre des traditions. Les peintures rupestres de Laas Geel, vieilles de plusieurs millénaires, sont parmi les mieux conservées d'Afrique. La danse dhaanto accompagne les fêtes.
+L'élevage est le pilier de l'économie : la Somalie possède l'un des plus grands troupeaux de dromadaires au monde et exporte ses animaux vers la péninsule Arabique. Le sorgho, le maïs, le sésame et la banane sont cultivés entre les fleuves Juba et Shebelle. Le pays est aussi un grand producteur d'encens. Les sécheresses restent une menace.
+
+Soudan.html;sd;SDN;soudan;Soudan;le Soudan;du Soudan;soudanaise;Khartoum;soudan.css
+Pyramides de Méroé;*Djebel Barkal;Khartoum
+*Ful medames;*Kisra;*Mullah;*Asida
+Le Soudan abrite les pyramides de Méroé, plus nombreuses que celles d'Égypte et héritées des royaumes de Koush. L'arabe et l'anglais sont les langues officielles, et les peuples arabes, nubiens, bejas et fours y cohabitent. Les cérémonies soufies d'Omdurman, le henné et le café jebena font partie des traditions. Depuis avril 2023, le pays traverse une guerre qui a déplacé des millions de personnes.
+Le Soudan dispose de vastes terres fertiles, notamment dans le grand périmètre irrigué de la Gezira. Le sorgho, le mil et le blé sont cultivés pour l'alimentation. Le pays est le premier producteur mondial de gomme arabique et exporte du sésame, du coton et du bétail. La guerre perturbe fortement les récoltes et l'approvisionnement.
+
+SoudanDuSud.html;ss;SSD;-;Soudan du Sud;le Soudan du Sud;du Soudan du Sud;sud-soudanaise;Djouba;soudan.css
+*Marais du Sudd;*Parc national de Boma;*Nil Blanc, Djouba
+*Kisra;*Asida;*Ful;*Poisson du Nil
+Indépendant depuis le 9 juillet 2011, le Soudan du Sud est le plus jeune État du monde. L'anglais est la langue officielle, à côté d'une soixantaine de langues locales. Les Dinka, les Nuer, les Shilluk et les Azandé comptent parmi ses principaux peuples. Le bétail tient une place centrale dans les mariages, les chants et l'honneur des familles. La lutte traditionnelle rassemble les foules.
+La majorité des habitants vit de l'élevage et d'une agriculture de subsistance. Le sorgho est la culture principale, avec le maïs, l'arachide, le sésame et le manioc. Le troupeau bovin est immense par rapport à la population. Les terres sont fertiles, mais les conflits et les inondations limitent les récoltes et l'économie dépend surtout du pétrole.
+
+Swazilland.html;sz;SWZ;swazilland;Eswatini;l'Eswatini;de l'Eswatini;swazie;Mbabane (capitale royale : Lobamba);Swazilland.css
+*Vallée d'Ezulwini;*Parc royal de Hlane;Eswatini
+*Sishwala;*Emasi;*Umncweba;*Siphuphe
+L'Eswatini, appelé Swaziland jusqu'en 2018, est l'une des dernières monarchies absolues du monde. Le swati et l'anglais sont les langues officielles. L'Umhlanga, ou danse des roseaux, rassemble chaque année des dizaines de milliers de jeunes filles, et l'Incwala célèbre la royauté et les premières récoltes. Les tissus emahiya et l'artisanat du verre sont réputés.
+La canne à sucre est la grande culture d'exportation de l'Eswatini. Les agrumes, l'ananas, le coton et le bois complètent les ventes. À côté de ces grandes plantations irriguées, les familles cultivent surtout le maïs sur les terres de la nation swazie et élèvent des bovins, signe de richesse et de prestige.
+
+Tanzanie.html;tz;TZA;Tanzanie;Tanzanie;la Tanzanie;de la Tanzanie;tanzanienne;Dodoma (capitale économique : Dar es Salaam);Tanzanie.css
+Zanzibar;Dar es Salaam;Zanzibar
+*Ugali;*Pilau;*Mishkaki;*Ndizi nyama
+Plus de 120 peuples vivent en Tanzanie, unis par le swahili, langue nationale. Les Maasaï, les Sukuma et les Chagga y gardent des traditions fortes. Stone Town, à Zanzibar, mêle influences africaines, arabes, indiennes et européennes. Le taarab, le bongo flava et la peinture tingatinga font sa renommée. Le Kilimandjaro, à 5 895 mètres, est le plus haut sommet d'Afrique.
+L'agriculture emploie la majorité des Tanzaniens et pèse environ un quart de l'économie. Le café, la noix de cajou, le tabac, le coton, le thé et le sisal sont exportés, ainsi que le clou de girofle de Zanzibar. Le maïs, le riz, le manioc, la banane et le haricot sont les cultures vivrières. L'élevage est l'un des plus importants du continent.
+
+Togo.html;tg;TGO;Togo;Togo;le Togo;du Togo;togolaise;Lomé;Togo.css
+Lomé;Plage de Lomé;Togo
+Akoumé et gboma;Pinon;Poisson à la tomate;Soupe de viande
+Le Togo compte une quarantaine d'ethnies, dont les Ewe au sud et les Kabyè au nord. Le français est la langue officielle. Le Koutammakou, pays des Batammariba et de leurs maisons-tours en terre, est classé au patrimoine mondial de l'UNESCO. Les Evala, luttes d'initiation en pays kabyè, et la fête d'Epe Ekpe, chez les Guin, marquent l'année.
+L'agriculture occupe une grande partie des actifs. Le maïs, le manioc, l'igname, le sorgho et le niébé nourrissent les familles. Le café, le cacao, le coton, le soja et l'anacarde sont produits pour l'exportation. Le Togo s'est aussi fait connaître pour son soja biologique, vendu en Europe.
+
+Tunie.html;tn;TUN;Tunisie;Tunisie;la Tunisie;de la Tunisie;tunisienne;Tunis;Tunisie.css
+Habitat berbère, sud tunisien;Tunisie;Tunisie
+*Couscous;*Brik;*Lablabi;*Ojja
+La Tunisie est l'héritière de Carthage, de Rome, du monde arabe et des Amazighs. L'arabe est la langue officielle. La médina de Tunis, l'amphithéâtre d'El Jem et la ville sainte de Kairouan sont classés au patrimoine mondial de l'UNESCO. Le malouf, la poterie de Sejnane, la chéchia et le jasmin font partie de l'art de vivre tunisien.
+La Tunisie est l'un des plus grands producteurs mondiaux d'huile d'olive. La datte Deglet Nour, les agrumes du Cap Bon et les produits de la mer sont également exportés. Le blé et l'orge couvrent les plaines du nord, mais leur production dépend des pluies et doit être complétée par des importations. La sécheresse est le grand défi.
+
+Uganda.html;ug;UGA;Uganda;Ouganda;l'Ouganda;de l'Ouganda;ougandaise;Kampala;Uganda.css
+Lac Bunyonyi;Ligne de l'équateur;Lac Bunyonyi
+*Matoke;*Rolex;*Luwombo;*Posho
+Plus de cinquante peuples vivent en Ouganda, dont les Baganda, les Banyankole et les Basoga. L'anglais et le swahili sont les langues officielles, et le luganda est très parlé. Le royaume du Buganda garde un rôle culturel important, tout comme les tombes de Kasubi. L'étoffe d'écorce, fabriquée à partir du figuier mutuba, est reconnue par l'UNESCO. Le pays abrite près de la moitié des gorilles de montagne.
+Grâce à des sols fertiles et des pluies régulières, l'agriculture est l'une des forces du pays. L'Ouganda est l'un des premiers exportateurs africains de café. Le thé, le coton, le cacao et les fleurs sont aussi vendus à l'étranger. La banane à cuire, le manioc, le maïs et le haricot nourrissent la population, avec le poisson du lac Victoria.
+
+zambie.html;zm;ZMB;zambie;Zambie;la Zambie;de la Zambie;zambienne;Lusaka;zambie.css
+*Chutes Victoria;*Parc de South Luangwa;*Lac Kariba
+*Nshima;*Ifisashi;*Kapenta;*Ifinkubala
+Plus de 70 peuples vivent en Zambie, dont les Bemba, les Tonga, les Chewa et les Lozi. L'anglais est la langue officielle. La Kuomboka, grande traversée en barque du roi des Lozi, est la fête la plus célèbre du pays. Le Gule Wamkulu et le Makishi, danses masquées, sont inscrits au patrimoine immatériel de l'UNESCO. Les chutes Victoria se nomment ici Mosi-oa-Tunya, « la fumée qui gronde ».
+L'agriculture occupe plus de la moitié des actifs. Le maïs est la culture reine et sert à préparer le nshima. Le soja, le manioc, l'arachide et le blé irrigué progressent. Le sucre, le tabac et le coton sont exportés. Le pays possède d'importantes réserves d'eau et de terres, mais reste sensible aux sécheresses.
+
+Zimbabwe.html;zw;ZWE;Zimbabwe;Zimbabwe;le Zimbabwe;du Zimbabwe;zimbabwéenne;Harare;Zimbabwe.css
+Harare;Barrage;Zimbabwe
+*Sadza;*Muriwo;*Nyama;*Mopane
+Le Zimbabwe tire son nom du Grand Zimbabwe, cité de pierre médiévale classée au patrimoine mondial. Les Shona et les Ndebele sont les deux plus grands peuples, et la Constitution reconnaît seize langues officielles. La mbira, instrument à lamelles, et les sculptures en pierre shona sont admirées dans le monde entier. Le pays partage les chutes Victoria avec la Zambie.
+Le tabac est la première culture d'exportation du Zimbabwe, l'un des plus grands producteurs d'Afrique. Le maïs, base du sadza, le sorgho, le mil et le blé servent à l'alimentation. Le coton, le sucre, les agrumes et l'horticulture complètent le secteur. La réforme agraire des années 2000 et les sécheresses ont profondément marqué l'agriculture.

@@ -1,0 +1,1555 @@
+{
+ "AfriqueduSud.html": {
+  "entete": "afriquedusud/south-africa-26912_1280.png",
+  "bandeau": "cameroon img/camerron.jpg",
+  "css": "AfriqueduSud.css",
+  "lieux": [
+   "afriquedusud/end1AS.jpg",
+   "afriquedusud/end2AS.jpg",
+   "afriquedusud/End3AS.jpg"
+  ],
+  "politique": [
+   "afriquedusud/1ermAS.jpg",
+   "afriquedusud/prAS.jpg",
+   "afriquedusud/GAS.jpeg",
+   "afriquedusud/minsAGP.jpg",
+   "afriquedusud/minsDAS.png",
+   "afriquedusud/minsEAS.jpg"
+  ],
+  "culture": [
+   "afriquedusud/CilAS1.jpg",
+   "afriquedusud/culAS2.jpg",
+   "afriquedusud/culAS3.jpg",
+   "afriquedusud/culAS4.jpg"
+  ],
+  "plats": [
+   "afriquedusud/Gas1AS.jpg",
+   "afriquedusud/Gast2AS.jpg",
+   "afriquedusud/gast3AS.jpeg",
+   "afriquedusud/Gast4AS.jpg"
+  ],
+  "agri": [
+   "afriquedusud/Ag2AS.jpg",
+   "afriquedusud/Agr1AS.jpg",
+   "afriquedusud/Agr3AS.jpg"
+  ]
+ },
+ "Algerie.html": {
+  "entete": "Algerieimg/algeria-161961_1280.png",
+  "bandeau": "cameroon img/camerron.jpg",
+  "css": "Algerie.css",
+  "lieux": [
+   "Algerieimg/endroit1A.jpg",
+   "Algerieimg/endrA2.jpg",
+   "Algerieimg/Endr3A.jpg"
+  ],
+  "politique": [
+   "Algerieimg/1erministreA.jpg",
+   "Algerieimg/PrA.jpg",
+   "Algerieimg/GouverneurA.jpg",
+   "Algerieimg/ministre de l'agriculture A.jpg",
+   "Algerieimg/ministre de la defense A.jpg",
+   "Algerieimg/ministre de l'eductionA.png"
+  ],
+  "culture": [
+   "Algerieimg/cul1A.png",
+   "Algerieimg/cul2A.jpg",
+   "Algerieimg/Cul3A.jpg",
+   "Algerieimg/cul4A.jpg"
+  ],
+  "plats": [
+   "Algerieimg/gqs1A.jpg",
+   "Algerieimg/gast2A.jpeg",
+   "Algerieimg/gast4A.jpg",
+   "cameroon img/Gast4Ndole.jpg"
+  ],
+  "agri": [
+   "Algerieimg/Alg3A.jpg",
+   "Algerieimg/ALg2.jpg",
+   "Algerieimg/alg1A.jpg"
+  ]
+ },
+ "Angola.html": {
+  "entete": "angola/flag-2313964_1280.png",
+  "bandeau": "cameroon img/camerron.jpg",
+  "css": "Angola.css",
+  "lieux": [
+   "angola/endr1A.jpg",
+   "angola/endr2AN.jpg",
+   "angola/endr3A.jpg"
+  ],
+  "politique": [
+   "angola/1ermini.jpg",
+   "angola/PrAN.jpg",
+   "angola/GouvnAN.jpg",
+   "angola/MINA.png",
+   "angola/minsDA.jpeg",
+   "angola/ministrEA.jpg"
+  ],
+  "culture": [
+   "angola/cul1A.jpg",
+   "angola/ANgCUL2.jpg",
+   "angola/ANgC3.jpg",
+   "angola/culA4.jpg"
+  ],
+  "plats": [
+   "angola/Gast1A.jpeg",
+   "angola/Gast2A.jpg",
+   "angola/Gastr3A.jpg",
+   "angola/Gastr4A.jpg"
+  ],
+  "agri": [
+   "Algerieimg/Alg3A.jpg",
+   "Algerieimg/ALg2.jpg",
+   "Algerieimg/alg1A.jpg"
+  ]
+ },
+ "Benin.html": {
+  "entete": "Benin/benin-flag-wrinkled-dark-background-3d-render.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Benin.css",
+  "lieux": [
+   "Benin/Endr1B.jpg",
+   "Benin/Endr2B.jpg",
+   "Benin/endr3B.jpg"
+  ],
+  "politique": [
+   "Benin/1erministreB.jpg",
+   "Benin/PrB.jpg",
+   "Benin/Gouvern.jpg"
+  ],
+  "culture": [
+   "Benin/Cult1B.jpg",
+   "Benin/Cult2B.png",
+   "Benin/Cult3B.jpg",
+   "Benin/Cult4b.jpg"
+  ],
+  "plats": [
+   "Benin/gast1.png",
+   "Benin/Gast3.jpg",
+   "Benin/Gast4.jpg",
+   "Benin/Gastr2.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Botwana.html": {
+  "entete": "Botwana/botswana-1184114_1280.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Botwana.css",
+  "lieux": [
+   "Botwana/endr1B.jpeg",
+   "Botwana/end2B.jpg",
+   "Botwana/Endr3.jpg"
+  ],
+  "politique": [
+   "Botwana/1erministB.jpg",
+   "Botwana/Prbo.jpeg",
+   "Botwana/GOuv.jpg"
+  ],
+  "culture": [
+   "Botwana/Cult1Bo.jpg",
+   "Botwana/Cult2b.jpeg",
+   "Botwana/Cult2B.jpg",
+   "Botwana/Cult4B.jpeg"
+  ],
+  "plats": [
+   "Botwana/Gastr1.jpg",
+   "Botwana/Gastr1.jpg",
+   "Benin/Gast4.jpg",
+   "Benin/Gastr2.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Burkina.html": {
+  "entete": "burkina/flag-1040543_1920.png",
+  "bandeau": "cameroon img/camerron.jpg",
+  "css": "Burkina.css",
+  "lieux": [
+   "burkina/End1B.jpg",
+   "burkina/Endr2B.jpg",
+   "burkina/Endr3B.jpg"
+  ],
+  "politique": [
+   "burkina/1erMb.jpeg",
+   "burkina/PRb.jpg",
+   "burkina/GouvB.jpg",
+   "burkina/MinisAB.jpeg",
+   "burkina/minsDB.jpg",
+   "burkina/MinistrEB.jpg"
+  ],
+  "culture": [
+   "burkina/cult1B.jpg",
+   "burkina/Cult2B.jpg",
+   "burkina/Cult3B.jpg",
+   "burkina/Cult4B.jpg"
+  ],
+  "plats": [
+   "burkina/gastB.jpg",
+   "burkina/Gast4B.jpeg",
+   "burkina/Gastr2B.jpg",
+   "burkina/Gqst3B.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Cameroon.html": {
+  "entete": "cameroon img/accuel.jpg",
+  "bandeau": "cameroon img/camerron.jpg",
+  "css": "Cameroon.css",
+  "lieux": [
+   "cameroon img/en1.jpg",
+   "cameroon img/end2.png",
+   "cameroon img/end3.jpg"
+  ],
+  "politique": [
+   "cameroon img/1erm.jpg",
+   "cameroon img/prC.jpg",
+   "cameroon img/gouverneur.jpg",
+   "cameroon img/ministre de l'agricultureC.jpg",
+   "cameroon img/ministre de la defenseC.jpg",
+   "cameroon img/ministre de l'educationC.jpg"
+  ],
+  "culture": [
+   "cameroon img/culture.jpg",
+   "cameroon img/culture1C.jpg",
+   "cameroon img/culture2C.jpg",
+   "cameroon img/Cultur3C.jpg"
+  ],
+  "plats": [
+   "cameroon img/Gas1Ndolé.jpg",
+   "cameroon img/gast2C.jpeg",
+   "cameroon img/Gast3Eru.jpg",
+   "cameroon img/Gast4Ndole.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Centr.html": {
+  "entete": "Centrafrique/closeup-shot-realistic-flag-south-africa-with-interesting-textures.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Centr.css",
+  "lieux": [
+   "congo/End1con.jpg",
+   "congo/Endr2.jpg",
+   "congo/Endr3.jpg"
+  ],
+  "politique": [
+   "Centrafrique/1er m.png",
+   "Centrafrique/PrC.jpg",
+   "Centrafrique/Gouv.jpg"
+  ],
+  "culture": [
+   "Centrafrique/cult.jpg",
+   "Centrafrique/cult2.jpg",
+   "Centrafrique/Cult3.jpg",
+   "Centrafrique/Cult4.jpg"
+  ],
+  "plats": [
+   "Centrafrique/gast1.jpg",
+   "Centrafrique/gast2.jpg",
+   "Centrafrique/Gast3.jpg",
+   "Centrafrique/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Chad.html": {
+  "entete": "Chad/flag-romania.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Chad.css",
+  "lieux": [
+   "Chad/endr1.jpg",
+   "Chad/endr2.jpg",
+   "Chad/Endr3.jpg"
+  ],
+  "politique": [
+   "Chad/1ERM.jpg",
+   "Chad/Pres.jpg",
+   "Chad/gouv.jpg"
+  ],
+  "culture": [
+   "Chad/cul1.jpg",
+   "Chad/cul2.png",
+   "Chad/cul3.jpg",
+   "Chad/cuk4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Congo.html": {
+  "entete": "congo/congo-flag.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Congo.css",
+  "lieux": [
+   "congo/End1con.jpg",
+   "congo/Endr2.jpg",
+   "congo/Endr3.jpg"
+  ],
+  "politique": [
+   "Benin/1erministreB.jpg",
+   "Benin/PrB.jpg",
+   "Benin/Gouvern.jpg"
+  ],
+  "culture": [
+   "Benin/Cult1B.jpg",
+   "Benin/Cult2B.png",
+   "Benin/Cult3B.jpg",
+   "Benin/Cult4b.jpg"
+  ],
+  "plats": [
+   "Benin/gast1.png",
+   "Benin/Gast3.jpg",
+   "Benin/Gast4.jpg",
+   "Benin/Gastr2.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Djibou.html": {
+  "entete": "djibouti/flag-djibouti.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Djibouti.css",
+  "lieux": [
+   "djibouti/Endr1.jpg",
+   "djibouti/endr3.jpg",
+   "congo/Endr3.jpg"
+  ],
+  "politique": [
+   "djibouti/1er ministre.jpeg",
+   "djibouti/pr2.jpg",
+   "djibouti/Gouver.jpg"
+  ],
+  "culture": [
+   "djibouti/cult2.jpg",
+   "djibouti/cult3.jpg",
+   "djibouti/cultD.jpg",
+   "djibouti/cult4.jpg"
+  ],
+  "plats": [
+   "djibouti/gasrt1.jpg",
+   "djibouti/gast2.jpg",
+   "djibouti/gast3.jpg",
+   "djibouti/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Egypt.html": {
+  "entete": "egypt/egypt-flag-white-background.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Egypt.css",
+  "lieux": [
+   "egypt/endr1.jpg",
+   "egypt/endr2.jpg",
+   "egypt/Endr3.jpg"
+  ],
+  "politique": [
+   "egypt/1er minis.jpg",
+   "egypt/pregypte.jpg",
+   "egypt/Gouv.jpg"
+  ],
+  "culture": [
+   "egypt/cult1.jpg",
+   "egypt/Cult2.jpg",
+   "egypt/CUL3.jpg",
+   "egypt/cult4.jpg"
+  ],
+  "plats": [
+   "egypt/Gastr1.jpg",
+   "egypt/Gastr2.jpg",
+   "egypt/Gast3.jpg",
+   "egypt/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Eritrea.html": {
+  "entete": "eritrea/closeup-shot-waving-flag-eritrea-with-interesting-textures.jpg",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "Eritrea.css",
+  "lieux": [
+   "eritrea/endr1.jpeg",
+   "eritrea/endr2.jpeg",
+   "eritrea/endr3.jpg"
+  ],
+  "politique": [
+   "eritrea/1erminisr.jpg",
+   "eritrea/prer.jpg",
+   "eritrea/Gouver.jpg"
+  ],
+  "culture": [
+   "eritrea/cult1.jpg",
+   "eritrea/cul2.jpg",
+   "eritrea/cul3.jpg",
+   "eritrea/Cult4.jpg"
+  ],
+  "plats": [
+   "eritrea/Gast1.jpg",
+   "eritrea/Gastr2.jpg",
+   "eritrea/gast3.jpeg",
+   "eritrea/Gastr4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Ethiopie.html": {
+  "entete": "Ethiopie/closeup-shot-waving-flag-eritrea-with-interesting-textures.jpg",
+  "bandeau": "Ethiopie/25631910_7096222.jpg",
+  "css": "Ethiopie.css",
+  "lieux": [
+   "Ethiopie/Endr1.jpg",
+   "Ethiopie/endr2.jpg",
+   "Ethiopie/Endr3.jpg"
+  ],
+  "politique": [
+   "Ethiopie/1ermin.jpeg",
+   "Ethiopie/PRE.jpg",
+   "Ethiopie/Gouvernet.jpg"
+  ],
+  "culture": [
+   "eritrea/cult1.jpg",
+   "eritrea/cul2.jpg",
+   "eritrea/cul3.jpg",
+   "eritrea/Cult4.jpg"
+  ],
+  "plats": [
+   "Ethiopie/gast1.jpg",
+   "Ethiopie/gast2.jpg",
+   "Ethiopie/gast2.jpg",
+   "eritrea/Gastr4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Gambie.html": {
+  "entete": "GABON/tanzania-flag.jpg",
+  "bandeau": "GABON/african-tribal-pattern-background-colorful-tone.jpg",
+  "css": "Gambie.css",
+  "lieux": [
+   "GABON/END1.jpg",
+   "GABON/endr2.jpg",
+   "GABON/endr3.jpg"
+  ],
+  "politique": [
+   "GABON/1ermins.jpeg",
+   "GABON/PrG.jpg",
+   "GABON/gouve.jpg"
+  ],
+  "culture": [
+   "GABON/cult1.jpg",
+   "GABON/cul2.jpg",
+   "GABON/CUL3.jpg",
+   "GABON/cult4.jpg"
+  ],
+  "plats": [
+   "Ethiopie/gast1.jpg",
+   "Ethiopie/gast2.jpg",
+   "Ethiopie/gast2.jpg",
+   "eritrea/Gastr4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Ghana.html": {
+  "entete": "Ghanaimg/culture.jpg",
+  "bandeau": "Ghanaimg/25232841_7082184.jpg",
+  "css": "Ghana.css",
+  "lieux": [
+   "Ghanaimg/Endroit1.jpg",
+   "Ghanaimg/endroit2.jpg",
+   "Ghanaimg/endroit3.jpg",
+   "Ghanaimg/endroit4.jpg",
+   "Ghanaimg/endroit5.jpg",
+   "Ghanaimg/endroit6.jpg"
+  ],
+  "politique": [
+   "Ghanaimg/Le-Premier ministre Ghana.jpg",
+   "Ghanaimg/prGh.jpg",
+   "Ghanaimg/Gouverneur.png",
+   "Ghanaimg/ministre de l'agriculture.jpg",
+   "Ghanaimg/ministre de la defense G.jpg",
+   "Ghanaimg/ministre de la defenseG.jpg"
+  ],
+  "culture": [
+   "Ghanaimg/culture.jpg",
+   "Ghanaimg/culture2G.jpg",
+   "Ghanaimg/culture3G.jpg",
+   "Ghanaimg/culture4G.jpg"
+  ],
+  "plats": [
+   "Ghanaimg/gastronomie1G.jpg",
+   "Ghanaimg/gastronomie2G.jpg",
+   "Ghanaimg/Gastronomie3.jpg",
+   "Ghanaimg/Gastronomie4G.jpg"
+  ],
+  "agri": [
+   "Ghanaimg/riw.jpg",
+   "Ghanaimg/mais.jpg",
+   "Ghanaimg/manioc.jpg"
+  ]
+ },
+ "Guinea.html": {
+  "entete": "Guinea/3290857_481634-PH5HET-906.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Guinea.css",
+  "lieux": [
+   "Guinea/endr2.jpg",
+   "Guinea/endr3.jpg",
+   "Guinea/endr1.jpg"
+  ],
+  "politique": [
+   "Guinea/Le-Premier-Ministre.jpg",
+   "Guinea/Pre.jpg",
+   "Guinea/Gouvern.jpg"
+  ],
+  "culture": [
+   "Guinea/Cult1.jpg",
+   "Guinea/Cult2.jpg",
+   "Guinea/cul3.jpg",
+   "Guinea/Cult4.jpg"
+  ],
+  "plats": [
+   "Guinea/Gast1.jpg",
+   "Guinea/gast2.jpg",
+   "Guinea/Gast3.jpg",
+   "Guinea/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Guineeq.html": {
+  "entete": "Guine equatoriale/flag-1040593_1280.png",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Guineq.css",
+  "lieux": [
+   "Guine equatoriale/endr1g.jpg",
+   "Guine equatoriale/endr2.jpg",
+   "Guine equatoriale/endr3.png"
+  ],
+  "politique": [
+   "Guine equatoriale/1erminis.jpeg",
+   "Guine equatoriale/Pres.png",
+   "Guine equatoriale/Giuv.jpg"
+  ],
+  "culture": [
+   "Guine equatoriale/cult1.jpg",
+   "Guine equatoriale/CULT2.jpg",
+   "Guine equatoriale/CULT3.jpg",
+   "Guine equatoriale/CULT4.jpg"
+  ],
+  "plats": [
+   "Guine equatoriale/Gast1.jpg",
+   "Guine equatoriale/gast2.jpg",
+   "Guine equatoriale/gast3.jpg",
+   "Guine equatoriale/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Guinneb.html": {
+  "entete": "Guinne bissau/international-2693188_1280.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Guineeb.css",
+  "lieux": [
+   "Guinne bissau/endr1.jpeg",
+   "Guinne bissau/Endr2.JPG",
+   "Guinne bissau/Endr3.jpg"
+  ],
+  "politique": [
+   "Guinne bissau/1erminis.jpg",
+   "Guinne bissau/PRBB.jpg",
+   "Guinne bissau/Gouver.jpg"
+  ],
+  "culture": [
+   "Guinne bissau/Cult1.jpg",
+   "Guinne bissau/culT2.jpg",
+   "Guinne bissau/cult3.jpg",
+   "Guinne bissau/Cult4.jpg"
+  ],
+  "plats": [
+   "Guinne bissau/gAST1.jpg",
+   "Guinne bissau/gast2µ.jpg",
+   "Guinne bissau/Gast3.jpg",
+   "Guinne bissau/gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Keneya.html": {
+  "entete": "keneya/handcrafted-wooden-decorative-vase.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Keneya.css",
+  "lieux": [
+   "keneya/Endr1.jpg",
+   "keneya/end2.jpeg",
+   "keneya/Endr3.jpg"
+  ],
+  "politique": [
+   "keneya/1er ministr.jpg",
+   "keneya/pRq.jpg",
+   "keneya/gouv.jpg"
+  ],
+  "culture": [
+   "keneya/cul1.jpg",
+   "keneya/cult2.jpg",
+   "keneya/CULT3.jpg",
+   "keneya/CULT4.jpg"
+  ],
+  "plats": [
+   "keneya/gast1.jpg",
+   "keneya/gast2.jpg",
+   "keneya/gast3.jpg",
+   "Guinne bissau/gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Lesotho.html": {
+  "entete": "Lesotho/lesotho-flag-wrinkled-dark-background-3d-render.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Lesotho.css",
+  "lieux": [
+   "Liberia/Endr1.jpg",
+   "Liberia/Endr2.jpg",
+   "Liberia/endr3.png"
+  ],
+  "politique": [
+   "Lesotho/1erminis.jpg",
+   "Lesotho/Roi.jpg",
+   "Lesotho/gouv.jpg"
+  ],
+  "culture": [
+   "Lesotho/cult1.jpg",
+   "Lesotho/CULT2.jpg",
+   "Lesotho/Cul3.jpg",
+   "Lesotho/CUL4.jpg"
+  ],
+  "plats": [
+   "Liberia/gast1.jpg",
+   "Liberia/Gastr2.jpg",
+   "Liberia/Gast3.jpg",
+   "Liberia/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Liberia.html": {
+  "entete": "Liberia/26584215_7233658.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Liberia.css",
+  "lieux": [
+   "Liberia/Endr1.jpg",
+   "Liberia/Endr2.jpg",
+   "Liberia/endr3.png"
+  ],
+  "politique": [
+   "Liberia/1er ministre.jpg",
+   "Liberia/President.jpg",
+   "Liberia/gouv.jpg"
+  ],
+  "culture": [
+   "Liberia/cul1.jpg",
+   "Liberia/cul2.jpg",
+   "Liberia/cul3.jpg",
+   "Liberia/Cult4.jpg"
+  ],
+  "plats": [
+   "Liberia/gast1.jpg",
+   "Liberia/Gastr2.jpg",
+   "Liberia/Gast3.jpg",
+   "Liberia/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Libye.html": {
+  "entete": "libye/international-2694618_1280.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Libye.css",
+  "lieux": [
+   "libye/endr1.jpeg",
+   "libye/endr2.jpg",
+   "libye/ENDR3.jpg"
+  ],
+  "politique": [
+   "libye/1erm.jpg",
+   "libye/pre.jpg",
+   "libye/Gouvern.jpg"
+  ],
+  "culture": [
+   "libye/cult1.jpg",
+   "libye/cult2.jpeg",
+   "libye/CUL3.jpg",
+   "libye/CULT4.jpg"
+  ],
+  "plats": [
+   "Liberia/gast1.jpg",
+   "Liberia/Gastr2.jpg",
+   "Liberia/Gast3.jpg",
+   "Liberia/Gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Madagascar.html": {
+  "entete": "Madagascar/international-2694636_1280.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Madagascar.css",
+  "lieux": [
+   "Madagascar/endr1.jpg",
+   "Madagascar/ENDR2.jpg",
+   "Madagascar/endr3.jpg"
+  ],
+  "politique": [
+   "Madagascar/1er ministre.jpg",
+   "Madagascar/Pre.jpg",
+   "Madagascar/gov.jpg"
+  ],
+  "culture": [
+   "Madagascar/cul1.jpg",
+   "Madagascar/cul2.jpg",
+   "Madagascar/cul3.jpg",
+   "Madagascar/cul4.jpg"
+  ],
+  "plats": [
+   "Madagascar/gs1.jpg",
+   "Madagascar/gs2.jpg",
+   "Madagascar/gas3.jpg",
+   "Madagascar/gas4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Malawi.html": {
+  "entete": "Malawi/malawi-26920_1280.png",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Malawi.css",
+  "lieux": [
+   "Mauritanie/end1.jpg",
+   "Mauritanie/endr2.jpg",
+   "Mauritanie/endr3.jpg"
+  ],
+  "politique": [
+   "Malawi/1erm.jpeg",
+   "Malawi/PrZ.jpg",
+   "Malawi/Gouvn.jpg"
+  ],
+  "culture": [
+   "Malawi/Cult1.jpg",
+   "Malawi/cul2.jpg",
+   "Malawi/cul3.jpg",
+   "Malawi/cul4.jpg"
+  ],
+  "plats": [
+   "Mauritanie/Gastr1.jpg",
+   "Mauritanie/gast2.jpg",
+   "Mauritanie/gast3.jpg",
+   "Mauritanie/gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Mali.html": {
+  "entete": "mali/mali-flag-white-background.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Mali.css",
+  "lieux": [
+   "mali/Endr1.jpeg",
+   "mali/Endr2.jpg",
+   "mali/Endr3.jpg"
+  ],
+  "politique": [
+   "mali/1erm.jpg",
+   "mali/Prm.jpg",
+   "mali/Gouv.jpg"
+  ],
+  "culture": [
+   "mali/cul1.jpg",
+   "mali/cul2.jpeg",
+   "mali/cul3.jpg",
+   "mali/Cul4.jpg"
+  ],
+  "plats": [
+   "Madagascar/gs1.jpg",
+   "Madagascar/gs2.jpg",
+   "Madagascar/gas3.jpg",
+   "Madagascar/gas4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Maroc.html": {
+  "entete": "maroc/morocco-26942_1280.png",
+  "bandeau": "maroc/morocco-26942_1280.png",
+  "css": "Maroc.css",
+  "lieux": [
+   "maroc/end1M.jpg",
+   "maroc/end2.jpg",
+   "maroc/endroit3.jpg"
+  ],
+  "politique": [
+   "maroc/1erministreM.jpg",
+   "maroc/PRM.jpeg",
+   "maroc/GouvernM.jpeg",
+   "maroc/miniAM.png",
+   "maroc/minDM.jpg",
+   "maroc/minEM.jpg"
+  ],
+  "culture": [
+   "maroc/CUL1M.jpg",
+   "maroc/CultM2.jpg",
+   "maroc/CulturM3.jpg",
+   "maroc/CultM4.jpg"
+  ],
+  "plats": [
+   "maroc/GA1M.jpg",
+   "maroc/GA2M.jpg",
+   "maroc/GAST3M.jpg",
+   "maroc/GAST4M.jpg"
+  ],
+  "agri": [
+   "maroc/alg1A.jpg",
+   "maroc/AGM2.jpg",
+   "maroc/AGM3.jpg"
+  ]
+ },
+ "Mauritanie.html": {
+  "entete": "Mauritanie/mauritania-162357_1280.png",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Mauritanie.css",
+  "lieux": [
+   "Mauritanie/end1.jpg",
+   "Mauritanie/endr2.jpg",
+   "Mauritanie/endr3.jpg"
+  ],
+  "politique": [
+   "Mauritanie/1erm.jpg",
+   "Mauritanie/PRm.jpg",
+   "Mauritanie/Gouv.jpeg"
+  ],
+  "culture": [
+   "Mauritanie/Cul1.jpg",
+   "Mauritanie/cult2.jpg",
+   "Mauritanie/Cul3.jpg",
+   "Mauritanie/Cul4.jpg"
+  ],
+  "plats": [
+   "Mauritanie/Gastr1.jpg",
+   "Mauritanie/gast2.jpg",
+   "Mauritanie/gast3.jpg",
+   "Mauritanie/gast4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "Mozambique.html": {
+  "entete": "Mozambique/mozambique-flag.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Mozambique.css",
+  "lieux": [
+   "Mozambique/end1.jpg",
+   "Mozambique/endr2M.jpg",
+   "Mozambique/endr3.jpg"
+  ],
+  "politique": [
+   "Mozambique/1erminis.jpg",
+   "Mozambique/Pres.jpg",
+   "Mozambique/Gouv.jpg"
+  ],
+  "culture": [
+   "Mozambique/cult1.jpg",
+   "Mozambique/CUL2.jpg",
+   "Mozambique/Cul3.jpeg",
+   "Mozambique/CUL4.jpg"
+  ],
+  "plats": [
+   "Mauritanie/Gastr1.jpg",
+   "Mauritanie/gast2.jpg",
+   "Mauritanie/gast3.jpg",
+   "Mauritanie/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Namibie.html": {
+  "entete": "Namibie/closeup-shot-waving-flag-namibia-with-interesting-textures.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Namibie.css",
+  "lieux": [
+   "Namibie/endr1.jpg",
+   "Namibie/ENDR2.jpg",
+   "Namibie/e,dr3.jpg"
+  ],
+  "politique": [
+   "Namibie/1erminis.jpg",
+   "Namibie/PrNa.jpg",
+   "Namibie/Gouvern.jpg"
+  ],
+  "culture": [
+   "Namibie/cul1.jpg",
+   "Namibie/cult.jpeg",
+   "Namibie/Cul3.jpg",
+   "Namibie/Cul4.jpg"
+  ],
+  "plats": [
+   "Mauritanie/Gastr1.jpg",
+   "Mauritanie/gast2.jpg",
+   "Mauritanie/gast3.jpg",
+   "Mauritanie/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Niger.html": {
+  "entete": "niger/28428254_rm223-sasi-niger.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Niger.css",
+  "lieux": [
+   "niger/endr1.jpg",
+   "niger/endr2.jpg",
+   "niger/endr3.jpg"
+  ],
+  "politique": [
+   "niger/1er ministre.jpg",
+   "niger/prNI.jpg",
+   "niger/Gouver.jpg"
+  ],
+  "culture": [
+   "niger/cul1.jpg",
+   "niger/cul2.jpg",
+   "niger/cul3.jpg",
+   "niger/cul4.jpg"
+  ],
+  "plats": [
+   "Mauritanie/Gastr1.jpg",
+   "Mauritanie/gast2.jpg",
+   "Mauritanie/gast3.jpg",
+   "Mauritanie/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Rwanda.html": {
+  "entete": "Rwanda/rwanda-ornament.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Rwanda.css",
+  "lieux": [
+   "Rwanda/end1.jpg",
+   "Rwanda/endr2.jpg",
+   "Rwanda/endr3.png"
+  ],
+  "politique": [
+   "Rwanda/1er ministr.jpg",
+   "Rwanda/Preside.jpg",
+   "Rwanda/Gouv.jpg"
+  ],
+  "culture": [
+   "Rwanda/Cul1.jpg",
+   "Rwanda/Cul2.jpg",
+   "Rwanda/Cul3.jpg",
+   "Rwanda/Cul4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Senegal.html": {
+  "entete": "Senegal/closeup-shot-waving-flag-ghana-with-interesting-textures.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Senegal.css",
+  "lieux": [
+   "Senegal/End1.jpg",
+   "Senegal/endr2.jpeg",
+   "Senegal/end3.jpg"
+  ],
+  "politique": [
+   "Senegal/1er minis.jpg",
+   "Senegal/PrSe.jpg",
+   "Senegal/gouve.jpg"
+  ],
+  "culture": [
+   "Senegal/cul11.jpg",
+   "Senegal/Culr2.jpg",
+   "Senegal/cult3.jpg",
+   "Senegal/cuT4.jpg"
+  ],
+  "plats": [
+   "Senegal/Gastr1.jpg",
+   "Senegal/gast2.jpg",
+   "Senegal/gasst4.jpg",
+   "Senegal/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Sierra Leone.html": {
+  "entete": "Sierra Leone/sierra-leone-flag-wrinkled-dark-background-3d-render.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Sierra Leone.css",
+  "lieux": [
+   "Sierra Leone/endr1.jpg",
+   "Sierra Leone/endr2.jpg",
+   "Sierra Leone/endr3.jpg"
+  ],
+  "politique": [
+   "soudan/1ermin.jpg",
+   "soudan/Pr2.jpg",
+   "soudan/Gouvr.jpg"
+  ],
+  "culture": [
+   "soudan/Cul1.jpg",
+   "soudan/cul2.jpg",
+   "soudan/cul3.jpg",
+   "soudan/cul4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Somalie.html": {
+  "entete": "Somalie/closeup-shot-waving-flag-somali-with-interesting-textures.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Somalie.css",
+  "lieux": [
+   "soudan/endr1.jpg",
+   "soudan/endr2.jpg",
+   "soudan/endr3.jpg"
+  ],
+  "politique": [
+   "Somalie/1er ministre.jpg",
+   "Somalie/president.jpg",
+   "Somalie/Gouv.jpg"
+  ],
+  "culture": [
+   "Somalie/cul1.jpg",
+   "Somalie/CUL2.jpg",
+   "Somalie/CUL3.jpg",
+   "Somalie/CUL4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Soudan.html": {
+  "entete": "soudan/flag-kenya.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "soudan.css",
+  "lieux": [
+   "soudan/endr1.jpg",
+   "soudan/endr2.jpg",
+   "soudan/endr3.jpg"
+  ],
+  "politique": [
+   "soudan/1ermin.jpg",
+   "soudan/Pr2.jpg",
+   "soudan/Gouvr.jpg"
+  ],
+  "culture": [
+   "soudan/Cul1.jpg",
+   "soudan/cul2.jpg",
+   "soudan/cul3.jpg",
+   "soudan/cul4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Swazilland.html": {
+  "entete": "swazilland/handcrafted-wooden-decorative-masks-sculpture.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Swazilland.css",
+  "lieux": [
+   "swazilland/endr.jpg",
+   "swazilland/endr2.jpg",
+   "swazilland/endr3.jpg"
+  ],
+  "politique": [
+   "swazilland/1erm.jpg",
+   "swazilland/Pre.jpg",
+   "swazilland/G.png"
+  ],
+  "culture": [
+   "swazilland/cul1.jpg",
+   "swazilland/cul2.jpg",
+   "swazilland/cul3.jpg",
+   "swazilland/cul4.jpg"
+  ],
+  "plats": [
+   "Rwanda/gast1.jpg",
+   "Rwanda/gast2.jpg",
+   "Rwanda/gast3.jpg",
+   "Rwanda/gast4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Tanzanie.html": {
+  "entete": "Tanzanie/flag-2529145_1280.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Tanzanie.css",
+  "lieux": [
+   "Tanzanie/Endr1.jpg",
+   "Tanzanie/endr2.jpg",
+   "Tanzanie/endr3.jpg"
+  ],
+  "politique": [
+   "Tanzanie/1er minis.jpg",
+   "Tanzanie/Pres.jpg",
+   "Tanzanie/gouver.jpg"
+  ],
+  "culture": [
+   "Tanzanie/cul1.jpg",
+   "Tanzanie/Cul2.jpg",
+   "Tanzanie/CUL3.jpeg",
+   "Tunisie/cul4.jpg"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Togo.html": {
+  "entete": "Togo/TOGO.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Togo.css",
+  "lieux": [
+   "Togo/endr1.jpg",
+   "Togo/end2togo.jpg",
+   "Togo/edr3.jpg"
+  ],
+  "politique": [
+   "Togo/1erminist.jpg",
+   "Togo/Pre.jpg",
+   "Togo/Gouv.jpg"
+  ],
+  "culture": [
+   "Togo/Cul1.jpg",
+   "Togo/cul2.jpg",
+   "Togo/cul3.jpg",
+   "Togo/Cul4.jpg"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Tunie.html": {
+  "entete": "Tunisie/turkish-flag-flutters-flagpole-against-sky-with-clouds-with-copy-space-idea-background-wallpaper.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Tunisie.css",
+  "lieux": [
+   "Tunisie/End1.jpg",
+   "Tunisie/Endr2.jpg",
+   "Tunisie/End3.jpg"
+  ],
+  "politique": [
+   "Tunisie/1erminist.jpg",
+   "Tunisie/pre.jpg",
+   "Tunisie/Gouv.jpg"
+  ],
+  "culture": [
+   "Tunisie/cul1.jpg",
+   "Tunisie/cul2.jpg",
+   "Tunisie/cul3.jpg",
+   "Tunisie/cul4.jpg"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Uganda.html": {
+  "entete": "Uganda/uganda-flag.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Uganda.css",
+  "lieux": [
+   "Uganda/endr1.jpg",
+   "Uganda/endr2.jpg",
+   "Uganda/Endr3.jpg"
+  ],
+  "politique": [
+   "Uganda/1ermin.jpg",
+   "Uganda/PRES.jpg",
+   "Uganda/Gouver.jpg"
+  ],
+  "culture": [
+   "Uganda/cul1.jpg",
+   "Uganda/CUL2.jpg",
+   "Uganda/CUL3.jpg",
+   "Uganda/CUL4.jpg"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "Zimbabwe.html": {
+  "entete": "Zimbabwe/zimbabwe-flag.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "Zimbabwe.css",
+  "lieux": [
+   "Zimbabwe/endr1.jpg",
+   "Zimbabwe/endr2.jpg",
+   "Zimbabwe/endr3.jpg"
+  ],
+  "politique": [
+   "Zimbabwe/1ermi.jpg",
+   "Zimbabwe/PRs.jpg",
+   "Zimbabwe/Gouv.jpg"
+  ],
+  "culture": [
+   "Zimbabwe/cul1.jpg",
+   "Zimbabwe/cul2.jpg",
+   "Zimbabwe/cul3.png",
+   "Zimbabwe/cu4.png"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "burundi.html": {
+  "entete": "burundi/burundi-162256_1920.png",
+  "bandeau": "burundi/25232827_7062114.jpg",
+  "css": "burundi.css",
+  "lieux": [
+   "burundi/endr1b.jpg",
+   "burundi/endr2B.jpg",
+   "burundi/Endr3B.jpg"
+  ],
+  "politique": [
+   "burkina/1erMb.jpeg",
+   "burundi/PrB.jpg",
+   "burundi/gouvB.jpg"
+  ],
+  "culture": [
+   "burundi/CultB1.jpg",
+   "burundi/cultB2.jpg",
+   "burundi/cultB3.jpg",
+   "burundi/CulB4.jpg"
+  ],
+  "plats": [
+   "burundi/gas1B.JPG",
+   "burundi/Gast2.jpg",
+   "burundi/gast3b.jpg",
+   "burundi/gast4.png"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "côte d'ivoire.html": {
+  "entete": "imageci/beautiful-aerial-view-beach-sea.jpg",
+  "bandeau": "imageci/beautiful-tropical-beach-sea-ocean-with-coconut-palm-tree-sunrise-time.jpg",
+  "css": "côte d'ivoire.css",
+  "lieux": [
+   "imageci/abidjan.jpg",
+   "imageci/Assinie.jpg",
+   "imageci/basilic.jpg",
+   "imageci/BBR4.jpg",
+   "imageci/man.jpg",
+   "imageci/san pedro.jpg"
+  ],
+  "politique": [
+   "imageci/ROBERT-MAMBE.jpg",
+   "imageci/pr.jpg",
+   "imageci/bacongo.png",
+   "imageci/le-ministre-detat-ministre-de-lagriculture-du-developpement-rural-et-des-pr_1673z1k9mmv.jpg",
+   "imageci/ministre de la defense.jpg",
+   "imageci/minitres de l'education.jpg"
+  ],
+  "culture": [
+   "imageci/culture1.jpg",
+   "imageci/culture2.jpg",
+   "imageci/culture4.jpg",
+   "imageci/culture6.jpg"
+  ],
+  "plats": [
+   "imageci/arachide.jpg",
+   "imageci/alloco.jpg",
+   "imageci/garba (1).png",
+   "imageci/graine (2).jpg"
+  ],
+  "agri": [
+   "imageci/cacao.jpg",
+   "imageci/hevea.jpg",
+   "imageci/graine.jpg"
+  ]
+ },
+ "gabon.html": {
+  "entete": "GABON/tanzania-flag.jpg",
+  "bandeau": "GABON/african-tribal-pattern-background-colorful-tone.jpg",
+  "css": "Gabon.css",
+  "lieux": [
+   "GABON/END1.jpg",
+   "GABON/endr2.jpg",
+   "GABON/endr3.jpg"
+  ],
+  "politique": [
+   "GABON/1ermins.jpeg",
+   "GABON/PrG.jpg",
+   "GABON/gouve.jpg"
+  ],
+  "culture": [
+   "GABON/cult1.jpg",
+   "GABON/cul2.jpg",
+   "GABON/CUL3.jpg",
+   "GABON/cult4.jpg"
+  ],
+  "plats": [
+   "Ethiopie/gast1.jpg",
+   "Ethiopie/gast2.jpg",
+   "Ethiopie/gast2.jpg",
+   "eritrea/Gastr4.jpg"
+  ],
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ]
+ },
+ "nigeria.html": {
+  "entete": "nigeria/nigeria-flag.jpg",
+  "bandeau": "nigeria/deco.jpg",
+  "css": "Nigeria.css",
+  "lieux": [
+   "nigeria/end1N.jpg",
+   "nigeria/End2N.jpg",
+   "nigeria/end3N.jpg"
+  ],
+  "politique": [
+   "nigeria/1ermN.png",
+   "nigeria/nigeriaPjpg.jpg",
+   "nigeria/GouverneurN.jpg",
+   "nigeria/minisAN.jpg",
+   "nigeria/ministredeDN.jpg",
+   "nigeria/minisEdN.jpg"
+  ],
+  "culture": [
+   "nigeria/cul1n.jpg",
+   "nigeria/Cult2N.jpg",
+   "nigeria/culT3N.jpg",
+   "nigeria/CULT4ni.jpg"
+  ],
+  "plats": [
+   "nigeria/Gast1N.jpeg",
+   "nigeria/Gast2N.jpeg",
+   "nigeria/gast3N.jpeg",
+   "nigeria/Gast4.jpg"
+  ],
+  "agri": [
+   "nigeria/ag1N.jpg",
+   "nigeria/ag2.jpeg",
+   "nigeria/Ag3.jpeg"
+  ]
+ },
+ "zambie.html": {
+  "entete": "zambie/handcrafted-wooden-decorative-sculptures.jpg",
+  "bandeau": "Guinea/terracotta-vase-with-indigenous-pattern.jpg",
+  "css": "zambie.css",
+  "lieux": [
+   "Uganda/endr1.jpg",
+   "Uganda/endr2.jpg",
+   "Uganda/Endr3.jpg"
+  ],
+  "politique": [
+   "zambie/1m.jpg",
+   "zambie/pr2.jpg",
+   "zambie/Gouv.jpg"
+  ],
+  "culture": [
+   "zambie/cul1.jpg",
+   "zambie/CUL2.jpg",
+   "zambie/cul3.jpg",
+   "zambie/cul4.jpg"
+  ],
+  "plats": [
+   "Togo/gastr1.jpg",
+   "Togo/Gastr2.jpg",
+   "Togo/Gastr3.jpg",
+   "Togo/Gastr4.jpg"
+  ],
+  "agri": [
+   "Mozambique/agr1 (3).jpg",
+   "Mozambique/agr1 (2).jpg",
+   "Mozambique/agr1 (1).jpg"
+  ]
+ },
+ "CongoBrazzaville.html": {
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ],
+  "bandeau": "burundi/25232827_7062114.jpg"
+ },
+ "SoudanDuSud.html": {
+  "agri": [
+   "cameroon img/mai.jpg",
+   "cameroon img/manioc.jpg",
+   "cameroon img/bananep.jpg"
+  ],
+  "bandeau": "burundi/25232827_7062114.jpg"
+ }
+}

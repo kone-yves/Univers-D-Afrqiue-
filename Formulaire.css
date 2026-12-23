@@ -117,5 +117,18 @@ body{
     font-size: 18px;
     line-height: 24px;
     letter-spacing: 1px;
-}                                         
-            
+}
+
+/* Responsive : tablette et téléphone */
+@media (max-width: 860px){
+    *{ box-sizing: border-box; }
+    body{ width: 100%; height: auto; min-height: 100vh; padding: 16px; }
+    .wrapper{ grid-template-columns: 1fr; width: min(440px, calc(100vw - 32px)); height: auto; }
+    .banner{ position: static; order: -1; width: 100%; height: auto; padding: 24px 16px; clip-path: none; text-align: center; align-items: center; }
+    .wel_text{ margin: 0; font-size: 30px; }
+    .wrapper > div:empty{ display: none; }
+    .form{ padding: 24px 16px; }
+    .input{ width: min(260px, 60vw); }
+    .submit{ width: min(288px, 100%); }
+    .footer{ text-align: center; }
+}

@@ -1,0 +1,67 @@
+/* Compléments communs aux pages pays. La mise en page sur ordinateur
+   reste celle de la feuille de style de chaque pays. */
+body{ overflow-x: hidden; overflow-x: clip; }
+.welcom{ left: auto; right: 3%; }
+.ln2{ margin-left: 0; right: 40px; }
+.ivor p + p{ margin-top: 12px; }
+.gastronomie1{ width: 200px; }
+.gastronomie1 h2{ overflow-wrap: break-word; }
+.gastronomie1 h2.long{ font-size: 1.6em; line-height: 1.15; }
+/* Cadre avec texte, quand il n'y a pas de vraie photo du pays */
+.tuile{ display: grid; place-items: center; width: 300px; height: 200px; padding: 16px; box-sizing: border-box; background: #2c2f77; color: #fff; font: 24px/1.2 Kavoon, serif; text-align: center; }
+.gastronomie1 .tuile{ width: 200px; height: 200px; border-radius: 10px; font-size: 72px; }
+
+/* Tablette et téléphone */
+@media (max-width: 1200px){
+    *{ box-sizing: border-box; }
+    header{ position: relative; }
+    header img{ display: block; height: 70vh; max-height: 560px; }
+    header::after{ content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.45), transparent 35%, rgba(0,0,0,.6)); }
+    .link, .presentation, .ivory, .ivoire, .welcom{ z-index: 1; }
+    .link{ top: 12px; left: 16px; right: 16px; }
+    ul{ width: auto; flex-wrap: wrap; justify-content: center; gap: 4px 18px; font-size: 17px; }
+    .link a{ color: #fff; padding: 8px 0; }
+    .presentation{ top: auto; bottom: 178px; left: 20px; color: #fff; }
+    .ivory{ top: auto; bottom: 122px; left: 20px; right: 20px; font-size: clamp(16px, 4.4vw, 26px); }
+    .ivoire{ top: auto; bottom: 76px; left: 20px; right: 20px; font-size: clamp(13px, 3.6vw, 24px); }
+    .welcom{ top: auto; bottom: 12px; left: 20px; right: auto; font-size: 20px; }
+    .welcom h1{ background: none; -webkit-text-fill-color: #fff; animation: none; }
+    .write{ padding: 28px 16px 0; font-size: 15px; }
+    .verticale{ margin: 14px auto 0; }
+    .card{ flex-wrap: wrap; gap: 16px; padding: 0 16px; margin-top: 30px; }
+    .card1{ position: relative; flex: 1 1 280px; max-width: 420px; }
+    .card img, .card .tuile{ display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+    .abidjan, .Assinie, .basilic{ top: 14px; right: 0; margin: 0; padding: 2px 8px; }
+    .chiffre{ padding: 0 16px; font-size: 14px; }
+    .ligne1, .ligne2, .ln1, .ln2, .ln10{ display: none; }
+    .image2{ display: none; }
+    .pib, .autre{ margin: 0; background: #1b1b1b; padding: 16px 8px; text-align: center; }
+    .pib{ margin-top: 20px; padding-bottom: 0; font-size: clamp(8px, 1.9vw, 16px); }
+    .autre{ font-size: clamp(9px, 2vw, 18px); align-items: start; }
+    .pib h1, .autre h2{ flex: 1 1 0; min-width: 0; margin: 0; padding: 0 4px; }
+    .POLITIQUE{ margin-top: 56px; padding: 0 16px; }
+    .homme, .minitre{ flex-wrap: wrap; align-items: stretch; gap: 16px; margin-top: 28px; padding: 0 16px; }
+    .homme1, .ministre1{ flex: 1 1 240px; max-width: 320px; }
+    .homme img, .minitre img{ display: block; width: 100%; height: 300px; object-fit: cover; object-position: top; }
+    .culture{ margin: 48px 0 16px; padding: 0 16px; }
+    .general{ flex-wrap: wrap; justify-content: center; gap: 28px; padding: 32px 16px; }
+    .ivor{ flex: 1 1 320px; max-width: 620px; margin: 0; font-size: 17px; line-height: 1.6; }
+    .imgculture{ flex: 1 1 320px; max-width: 640px; grid-template-columns: 1fr 1fr; margin: 0; padding: 12px; align-self: start; }
+    .general img{ width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+    .gastronomie{ padding: 0 16px; }
+    .imgA{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 220px)); gap: 20px 16px; margin-top: 32px; padding: 0 16px; }
+    .gastronomie1{ width: auto; }
+    .imgA img, .gastronomie1 .tuile{ width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin-top: 0; }
+    .imgA:hover img{ scale: none; }
+    .gastronomie1 h2, .gastronomie1 h2.long{ font-size: 1.35em; }
+    .economie{ grid-template-columns: 1fr 1fr; gap: 12px; margin: 48px 0 0; padding: 0 16px; }
+    .ecriture{ grid-column: 1 / -1; margin-bottom: 12px; font-size: 17px; line-height: 1.6; }
+    .economie h1{ font-size: 26px; line-height: 1.2; }
+    .droits{ margin-left: 0; }
+    .ecimg{ grid-column: 1 / -1; }
+    .ecimg img, .ecimg1 img, .ecimg2 img{ position: static; display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 0; border: 0; }
+    .bientot{ position: static; margin: 48px 0 20px; text-align: center; font-size: 24px; }
+    .footer{ flex-wrap: wrap; gap: 22px 36px; margin-top: 0; padding: 26px 16px; }
+    .footer h1{ font-size: 22px; }
+    .icone{ position: static; margin: 0; padding: 12px; font-size: 24px; }
+}

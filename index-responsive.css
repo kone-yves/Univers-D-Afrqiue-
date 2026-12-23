@@ -1,0 +1,24 @@
+/* Carte : tablette et téléphone. Au-dessus de 1200 px, index.css s'applique seul. */
+@media (max-width: 1200px){
+    *{ box-sizing: border-box; }
+    body{ display: flex; flex-direction: column; gap: 14px; padding: 0 12px; }
+    .nav-bar{ order: 1; margin: 0 -12px; padding: 70px 16px 16px; }
+    .nav-bar ul{ justify-content: center; flex-wrap: wrap; gap: 6px 28px; }
+    .nav-bar a{ font-size: 22px; }
+    .left{ order: 0; height: 0; }
+    .write-left h1{ top: 22px; left: 0; right: 0; text-align: center; font-size: 28px; }
+    .slogan, .humanité, .card1, .card2, .card3, .card4, .card5, .cardrond1, .cardrond2, .cardrond3{ position: static; max-width: none; }
+    .slogan{ order: 2; font-size: 30px; text-align: center; }
+    .humanité{ order: 3; font-size: 22px; text-align: center; }
+    .map{ order: 4; }
+    /* Le dessin a de grandes marges vides : on cadre sur le continent */
+    .map-image{ position: relative; width: min(100%, 620px); aspect-ratio: 1; margin: 0 auto; overflow: hidden; }
+    .map-image svg{ width: 298%; max-width: none; height: auto; aspect-ratio: 7 / 4; margin: 0; left: -113%; top: -16%; }
+    .ligne, .linea, .AFRIQUE, .rond2, .rond3{ display: none; }
+    .cardrond1{ order: 5; } .cardrond2{ order: 6; } .cardrond3{ order: 7; }
+    .cardrond1, .cardrond2, .cardrond3{ padding: 18px 26px; }
+    .card1, .card2, .card3, .card4, .card5{ padding: 18px 18px 18px 78px; min-height: 80px; }
+    .num1, .num2, .num3, .num4, .num5{ position: static; width: 48px; height: 48px; padding: 0; margin: 16px 0 -78px 16px; display: grid; place-items: center; z-index: 1; }
+    .num1{ order: 8; } .card1{ order: 9; } .num2{ order: 10; } .card2{ order: 11; } .num3{ order: 12; } .card3{ order: 13; } .num4{ order: 14; } .card4{ order: 15; } .num5{ order: 16; } .card5{ order: 17; }
+    footer{ order: 20; margin-top: 30px; padding: 28px 16px; }
+}
