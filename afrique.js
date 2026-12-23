@@ -12,9 +12,10 @@ window.addEventListener('scroll', () => {
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
     });
 });
 
@@ -47,9 +48,9 @@ burger.addEventListener('click', () => {
 // Culture Slider (Exemple simple)
 const cultureSlider = document.querySelector('.culture-slider');
 const cultures = [
-    { img: 'assets/masai.jpg', title: 'Peuple Maasaï', desc: 'Gardiens des traditions en Afrique de l\'Est' },
-    { img: 'assets/touareg.jpg', title: 'Touaregs', desc: 'Nomades du désert du Sahara' },
-    { img: 'assets/zulu.jpg', title: 'Zoulous', desc: 'Guerriers légendaires d\'Afrique du Sud' }
+    { img: 'keneya/pRq.jpg', title: 'Peuple Maasaï', desc: 'Gardiens des traditions en Afrique de l\'Est' },
+    { img: 'Togo/TOGO.jpg', title: 'Peuple togolais', desc: 'Traditions riches d\'Afrique de l\'Ouest' },
+    { img: 'afriquedusud/culAS2.jpg', title: 'Culture sud-africaine', desc: 'Un héritage culturel diversifié' }
 ];
 
 cultures.forEach(culture => {

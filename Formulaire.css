@@ -61,6 +61,28 @@ body{
     background: linear-gradient(45deg, #0ef, #c800ff);
     cursor: progress;
 }
+.back-home{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #0ef;
+    border-radius: 50%;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.25s ease;
+    z-index: 1;
+}
+.back-home:hover,
+.back-home:focus-visible{
+    background: #0ef;
+    color: #081b29;
+}
 .footer{
     margin-top: 30px;
     letter-spacing: 0.5px;
